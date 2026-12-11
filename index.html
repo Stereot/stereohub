@@ -4,29 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StereoHub</title>
-<link rel="icon" href="stereohub-64.png">
+<link rel="icon" href="stereo-64.png">
 <style>
   :root { color-scheme: dark; }
-  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #101217; color: #E8E9EE; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: radial-gradient(ellipse at top, #232850, #15191F 70%) fixed; color: #EDEDF2; }
   main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
   .marca { display: flex; align-items: center; gap: 16px; }
   .marca img { width: 64px; height: 64px; }
   h1 { font-size: 40px; margin: 0; }
-  p { color: #A8ACBA; line-height: 1.6; font-size: 17px; }
-  .baixar { display: inline-block; margin: 24px 0 8px; padding: 14px 28px; border-radius: 10px; background: #2E5D8A; color: #fff; text-decoration: none; font-size: 18px; font-weight: 600; }
-  .baixar:hover { background: #356A9C; }
+  p { color: #9AA0B4; line-height: 1.6; font-size: 17px; }
+  .baixar { display: inline-block; margin: 24px 0 8px; padding: 14px 28px; border-radius: 10px; background: #FF2D2D; color: #fff; box-shadow: 0 0 18px rgba(255,45,45,.55); text-decoration: none; font-size: 18px; font-weight: 600; }
+  .baixar:hover { background: #FF4A4A; box-shadow: 0 0 26px rgba(255,45,45,.75); }
   .nota { font-size: 14px; color: #6C7080; }
   .cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 40px; }
-  .cartao { background: #1A1D24; border: 1px solid #262A33; border-radius: 14px; padding: 16px; }
+  .cartao { background: rgba(21,25,31,.75); border: 1px solid #2E3350; border-radius: 14px; padding: 16px; }
   .cartao b { display: block; font-size: 16px; margin-bottom: 4px; }
   .cartao span { color: #8C90A0; font-size: 14px; }
-  ol { color: #A8ACBA; line-height: 1.8; }
+  ol { color: #9AA0B4; line-height: 1.8; }
 </style>
 </head>
 <body>
 <main>
-  <div class="marca"><img src="stereohub-64.png" alt=""><h1>StereoHub</h1></div>
-  <p>O app da Stereo: entre com sua conta e tenha a live, o GAP, a cidade do Mundus, o servidor do Skyrim e o bot de música num lugar só.</p>
+  <div class="marca"><img src="stereo-64.png" alt=""><h1>StereoHub</h1></div>
+  <p>O app da Stereo: entre com sua conta e tenha a live (assistir e transmitir com o OBS), o GAP, a SkyCity, o servidor do Skyrim e o bot de música num lugar só.</p>
   <a class="baixar" id="baixar" href="https://github.com/Stereot/stereohub/releases/latest/download/StereoHub.exe">Baixar para Windows</a>
   <div class="nota" id="versao">Windows 10 ou 11 · não precisa de admin</div>
   <ol>
@@ -38,7 +38,7 @@
   <div class="cartoes">
     <div class="cartao"><b>📺 Live</b><span>assistir e transmitir</span></div>
     <div class="cartao"><b>🎮 GAP</b><span>gravar e enviar partidas</span></div>
-    <div class="cartao"><b>🏰 Cidade</b><span>a cidade do Mundus</span></div>
+    <div class="cartao"><b>🏰 SkyCity</b><span>a cidade do Mundus</span></div>
     <div class="cartao"><b>🐉 Skyrim</b><span>servidor do Together</span></div>
     <div class="cartao"><b>🎵 Music</b><span>bot de música</span></div>
   </div>
