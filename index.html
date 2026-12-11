@@ -4,19 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StereoHub</title>
+<link rel="icon" href="stereohub-64.png">
 <style>
-  body { margin:0; min-height:100vh; display:grid; place-items:center; background:#141414; color:#e6e6e6; font:16px/1.5 "Segoe UI",system-ui,sans-serif; }
-  main { max-width:480px; padding:32px 24px; }
-  h1 { font-size:32px; font-weight:500; margin:0 0 8px; }
-  p { color:#8c8c8c; margin:0 0 24px; }
-  .btn { display:inline-block; padding:10px 18px; border-radius:6px; background:#2e2e2e; color:#8c8c8c; border:1px solid #333; text-decoration:none; }
+  :root { color-scheme: dark; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #101217; color: #E8E9EE; }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
+  .marca { display: flex; align-items: center; gap: 16px; }
+  .marca img { width: 64px; height: 64px; }
+  h1 { font-size: 40px; margin: 0; }
+  p { color: #A8ACBA; line-height: 1.6; font-size: 17px; }
+  .baixar { display: inline-block; margin: 24px 0 8px; padding: 14px 28px; border-radius: 10px; background: #2E5D8A; color: #fff; text-decoration: none; font-size: 18px; font-weight: 600; }
+  .baixar:hover { background: #356A9C; }
+  .nota { font-size: 14px; color: #6C7080; }
+  .cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 40px; }
+  .cartao { background: #1A1D24; border: 1px solid #262A33; border-radius: 14px; padding: 16px; }
+  .cartao b { display: block; font-size: 16px; margin-bottom: 4px; }
+  .cartao span { color: #8C90A0; font-size: 14px; }
+  ol { color: #A8ACBA; line-height: 1.8; }
 </style>
 </head>
 <body>
 <main>
-  <h1>StereoHub</h1>
-  <p>Um app só para assistir e transmitir no Stereo Live, gravar suas partidas no GAP e entrar nos servidores da turma. Depois de instalar, entre com sua conta e espere a liberação.</p>
-  <span class="btn">Download em breve</span>
+  <div class="marca"><img src="stereohub-64.png" alt=""><h1>StereoHub</h1></div>
+  <p>O app da Stereo: entre com sua conta e tenha a live, o GAP, a cidade do Mundus, o servidor do Skyrim e o bot de música num lugar só.</p>
+  <a class="baixar" id="baixar" href="https://github.com/Stereot/stereohub/releases/latest/download/StereoHub.exe">Baixar para Windows</a>
+  <div class="nota" id="versao">Windows 10 ou 11 · não precisa de admin</div>
+  <ol>
+    <li>Abra o <b>StereoHub.exe</b> baixado e clique em <b>Sim</b> para instalar.<br>
+      <span class="nota">Se aparecer "O Windows protegeu o computador", clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. O aviso aparece porque o app ainda não tem assinatura digital.</span></li>
+    <li>Crie sua conta.</li>
+    <li>Espere a liberação. Os cartões aparecem sozinhos.</li>
+  </ol>
+  <div class="cartoes">
+    <div class="cartao"><b>📺 Live</b><span>assistir e transmitir</span></div>
+    <div class="cartao"><b>🎮 GAP</b><span>gravar e enviar partidas</span></div>
+    <div class="cartao"><b>🏰 Cidade</b><span>a cidade do Mundus</span></div>
+    <div class="cartao"><b>🐉 Skyrim</b><span>servidor do Together</span></div>
+    <div class="cartao"><b>🎵 Music</b><span>bot de música</span></div>
+  </div>
 </main>
+<script>
+  fetch("https://api.github.com/repos/Stereot/stereohub/releases/latest")
+    .then(r => r.ok ? r.json() : null)
+    .then(d => { if (d && d.tag_name) document.getElementById("versao").textContent = "Versão " + d.tag_name.replace(/^v/, "") + " · Windows 10 ou 11 · não precisa de admin"; })
+    .catch(() => {});
+</script>
 </body>
 </html>
