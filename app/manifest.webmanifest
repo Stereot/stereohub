@@ -1,11 +1,11 @@
 {
-  "name": "StereoHub",
+  "name": "StereoHub Mobile",
   "short_name": "StereoHub",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#070A14",
-  "theme_color": "#070A14",
+  "background_color": "#15191F",
+  "theme_color": "#15191F",
   "lang": "pt-BR",
   "icons": [
     {

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-skin="normal">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>StereoHub</title>
-<meta name="theme-color" content="#070A14">
+<meta name="theme-color" content="#15191F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -14,200 +14,200 @@
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="icon" href="icone-192.png">
 <style>
-  :root { color-scheme: dark; --fundo:#040404; --cartao:#0A0908; --cartao2:#12100D; --texto:#F3EADC; --fraco:#A39683; --gap:#FF7A00; --gap-escuro:#2B1500; --ouro:#FFC21A; --neon:#F2251E; --menta:#3DFF8A; --violeta:#A27BFF; --arte:none; }
-  html[data-skin="normal"] { --fundo:#070A14; --cartao:#10162C; --cartao2:#141B36; --texto:#EAF0FF; --fraco:#8A93B8; --gap:#2DE2C8; --gap-escuro:#0B3B37; --ouro:#FFC857; --neon:#FF2D2D; --menta:#3DFF8A; --violeta:#8B7BFF; --arte:none; }
-  html[data-skin="misato"] { --fundo:#07050B; --fundo2:#0B0812; --cartao:#100B18; --cartao2:#181024; --texto:#EFE8F6; --fraco:#A497B4; --gap:#E3243B; --gap-escuro:#3A0A12; --violeta:#A06BFF; --ouro:#B98CFF; --neon:#FF4D5E; --menta:#3DFF8A; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23E3243B%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M118%2040h20v34h30v20h-30v66h-20V94H88V74h30z%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%27120%27%20width%3D%2770%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%27134%27%20width%3D%2762%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2722%27%20y%3D%27148%27%20width%3D%2754%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2728%27%20y%3D%27162%27%20width%3D%2746%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2734%27%20y%3D%27176%27%20width%3D%2738%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="ritsuko"] { --fundo:#050505; --fundo2:#09090A; --cartao:#0E0E0F; --cartao2:#171718; --texto:#F4F1EA; --fraco:#A8A39A; --gap:#E8C86A; --gap-escuro:#2E2610; --violeta:#9FB4FF; --ouro:#F7F4EC; --neon:#E65050; --menta:#5BE08C; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23E8C86A%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23E8C86A%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%273%27%3E%3Cpath%20d%3D%27M20%20180V120h40l20-20h50V40%27%2F%3E%3Cpath%20d%3D%27M60%20190v-40h60l20-20h40%27%2F%3E%3Cpath%20d%3D%27M100%20190v-20h50V90%27%2F%3E%3Cpath%20d%3D%27M180%2030v40h-30%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27120%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%2740%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27180%27%20cy%3D%27130%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2790%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2770%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27150%27%20r%3D%277%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="asuka"] { --fundo:#080303; --fundo2:#0E0505; --cartao:#140707; --cartao2:#1F0B0B; --texto:#FFEDE8; --fraco:#B9958D; --gap:#F0272F; --gap-escuro:#3A0709; --violeta:#FF9A3C; --ouro:#FF8A1F; --neon:#FF5A2A; --menta:#5BE08C; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23F0272F%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M120%2020l60%2034v70l-60%2034-60-34V54z%27%20fill%3D%27none%27%20stroke%3D%27%23F0272F%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%278%27%2F%3E%3Cpath%20d%3D%27M20%20180l40-70%2012%2040z%27%2F%3E%3Cpath%20d%3D%27M150%20190l30-40%2010%2030z%27%2F%3E%3Cpath%20d%3D%27M40%2060l24-26%204%2030z%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="shinji"] { --fundo:#050309; --fundo2:#0A0612; --cartao:#0F0A1A; --cartao2:#181028; --texto:#EEEAF8; --fraco:#A49CBA; --gap:#8CFF3F; --gap-escuro:#16300A; --violeta:#A06BFF; --ouro:#B48CFF; --neon:#FF4A6A; --menta:#8CFF3F; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%238CFF3F%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cellipse%20cx%3D%2770%27%20cy%3D%27150%27%20rx%3D%277%27%20ry%3D%275%27%20transform%3D%27rotate(-20%2070%20150)%27%2F%3E%3Crect%20x%3D%2775%27%20y%3D%27116%27%20width%3D%272.6%27%20height%3D%2734%27%2F%3E%3Cpath%20d%3D%27M77%20116q10%206%2012%2018q-5-8-12-9z%27%2F%3E%3Cellipse%20cx%3D%27120%27%20cy%3D%27110%27%20rx%3D%277%27%20ry%3D%275%27%20transform%3D%27rotate(-20%20120%20110)%27%2F%3E%3Crect%20x%3D%27125%27%20y%3D%2776%27%20width%3D%272.6%27%20height%3D%2734%27%2F%3E%3Cpath%20d%3D%27M127%2076q10%206%2012%2018q-5-8-12-9z%27%2F%3E%3Cellipse%20cx%3D%27160%27%20cy%3D%27160%27%20rx%3D%277%27%20ry%3D%275%27%20transform%3D%27rotate(-20%20160%20160)%27%2F%3E%3Crect%20x%3D%27165%27%20y%3D%27126%27%20width%3D%272.6%27%20height%3D%2734%27%2F%3E%3Cpath%20d%3D%27M167%20126q10%206%2012%2018q-5-8-12-9z%27%2F%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%238CFF3F%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%273%27%3E%3Cpath%20d%3D%27M10%2070q30-20%2060%200t60%200t60%200%27%2F%3E%3Cpath%20d%3D%27M10%2086q30-20%2060%200t60%200t60%200%27%20opacity%3D%27.6%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); }
-  html[data-skin="rei"] { --fundo:#04060A; --fundo2:#070B12; --cartao:#0B1119; --cartao2:#121B27; --texto:#EAF2FF; --fraco:#93A3B8; --gap:#6FB7FF; --gap-escuro:#0B2338; --violeta:#B9C8FF; --ouro:#F2F6FF; --neon:#FF3B47; --menta:#5BE0B0; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%236FB7FF%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M140%2030a70%2070%200%201%200%2040%20120a56%2056%200%201%201-40-120z%27%2F%3E%3Ccircle%20cx%3D%2740%27%20cy%3D%2740%27%20r%3D%273%27%2F%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%2720%27%20r%3D%272%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%2790%27%20r%3D%272.5%27%2F%3E%3Ccircle%20cx%3D%27100%27%20cy%3D%2760%27%20r%3D%272%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="chihiro"] { --fundo:#EFE6D6; --fundo2:#E8DDCA; --cartao:#FBF6EC; --cartao2:#F3EBDD; --texto:#2B2622; --fraco:#6E655A; --gap:#B8372E; --gap-escuro:#F4D9D3; --violeta:#3F7F73; --ouro:#A8741A; --neon:#C2342B; --menta:#2F7D58; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23B8372E%27%20fill-opacity%3D%27.16%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Crect%20x%3D%2759%27%20y%3D%270%27%20width%3D%272%27%20height%3D%2720%27%2F%3E%3Crect%20x%3D%2746%27%20y%3D%2720%27%20width%3D%2728%27%20height%3D%274%27%20rx%3D%272%27%2F%3E%3Cellipse%20cx%3D%2760%27%20cy%3D%2742%27%20rx%3D%2716%27%20ry%3D%2719%27%2F%3E%3Crect%20x%3D%2750%27%20y%3D%2760%27%20width%3D%2720%27%20height%3D%274%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%27109%27%20y%3D%270%27%20width%3D%272%27%20height%3D%2740%27%2F%3E%3Crect%20x%3D%2796%27%20y%3D%2740%27%20width%3D%2728%27%20height%3D%274%27%20rx%3D%272%27%2F%3E%3Cellipse%20cx%3D%27110%27%20cy%3D%2762%27%20rx%3D%2716%27%20ry%3D%2719%27%2F%3E%3Crect%20x%3D%27100%27%20y%3D%2780%27%20width%3D%2720%27%20height%3D%274%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%27159%27%20y%3D%270%27%20width%3D%272%27%20height%3D%2724%27%2F%3E%3Crect%20x%3D%27146%27%20y%3D%2724%27%20width%3D%2728%27%20height%3D%274%27%20rx%3D%272%27%2F%3E%3Cellipse%20cx%3D%27160%27%20cy%3D%2746%27%20rx%3D%2716%27%20ry%3D%2719%27%2F%3E%3Crect%20x%3D%27150%27%20y%3D%2764%27%20width%3D%2720%27%20height%3D%274%27%20rx%3D%272%27%2F%3E%3Cpath%20transform%3D%27translate(70%20170)%20scale(1.4)%27%20d%3D%27M-30%2010a12%2012%200%200%201%208-20a16%2016%200%200%201%2030-4a12%2012%200%200%201%2020%2010a10%2010%200%200%201%202%2014z%27%2F%3E%3Cpath%20transform%3D%27translate(150%20150)%20scale(1)%27%20d%3D%27M-30%2010a12%2012%200%200%201%208-20a16%2016%200%200%201%2030-4a12%2012%200%200%201%2020%2010a10%2010%200%200%201%202%2014z%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="castelo"] { --fundo:#E9ECF0; --fundo2:#DFE4EA; --cartao:#F8F8F4; --cartao2:#EEF0EE; --texto:#26303B; --fraco:#5F6A75; --gap:#C9621E; --gap-escuro:#F6DFCB; --violeta:#3D6E9E; --ouro:#9C7A1E; --neon:#C2402A; --menta:#3F8A45; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23C9621E%27%20fill-opacity%3D%27.16%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M150.0%2032.0L154.4%2043.9L167.1%2044.4L157.2%2052.3L160.6%2064.6L150.0%2057.6L139.4%2064.6L142.8%2052.3L132.9%2044.4L145.6%2043.9Z%27%2F%3E%3Cpath%20d%3D%27M90.0%2098.0L93.0%20105.9L101.4%20106.3L94.8%20111.6L97.1%20119.7L90.0%20115.0L82.9%20119.7L85.2%20111.6L78.6%20106.3L87.0%20105.9Z%27%2F%3E%3Cpath%20d%3D%27M160.0%20131.0L162.2%20136.9L168.6%20137.2L163.6%20141.2L165.3%20147.3L160.0%20143.8L154.7%20147.3L156.4%20141.2L151.4%20137.2L157.8%20136.9Z%27%2F%3E%3Cg%20stroke%3D%27%23C9621E%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%272.5%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M150%2050l-50-40%27%2F%3E%3Cpath%20d%3D%27M90%20110l-40-32%27%2F%3E%3Cpath%20d%3D%27M160%20140l-30-24%27%2F%3E%3C%2Fg%3E%3Cpath%20transform%3D%27translate(60%20180)%20scale(1.3)%27%20d%3D%27M-30%2010a12%2012%200%200%201%208-20a16%2016%200%200%201%2030-4a12%2012%200%200%201%2020%2010a10%2010%200%200%201%202%2014z%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="porco"] { --fundo:#E6EEF2; --fundo2:#DAE6EC; --cartao:#F7F9F7; --cartao2:#ECF1F1; --texto:#1E2A33; --fraco:#56656F; --gap:#C0302A; --gap-escuro:#F5D6D3; --violeta:#1F6E9E; --ouro:#8A6B2A; --neon:#C0302A; --menta:#2F8460; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23C0302A%27%20fill-opacity%3D%27.16%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20transform%3D%27translate(110%2080)%20rotate(-12)%27%3E%3Cellipse%20cx%3D%270%27%20cy%3D%270%27%20rx%3D%2746%27%20ry%3D%2710%27%2F%3E%3Crect%20x%3D%27-14%27%20y%3D%27-34%27%20width%3D%2734%27%20height%3D%276%27%20rx%3D%273%27%2F%3E%3Crect%20x%3D%27-14%27%20y%3D%2722%27%20width%3D%2734%27%20height%3D%276%27%20rx%3D%273%27%20transform%3D%27translate(0%20-16)%27%2F%3E%3Crect%20x%3D%27-4%27%20y%3D%27-28%27%20width%3D%273%27%20height%3D%2722%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%27-28%27%20width%3D%273%27%20height%3D%2722%27%2F%3E%3Cpath%20d%3D%27M-46%200l-14-14h10l12%2010z%27%2F%3E%3Crect%20x%3D%2744%27%20y%3D%27-12%27%20width%3D%274%27%20height%3D%2724%27%20rx%3D%272%27%2F%3E%3C%2Fg%3E%3Cpath%20transform%3D%27translate(60%20160)%20scale(1.3)%27%20d%3D%27M-30%2010a12%2012%200%200%201%208-20a16%2016%200%200%201%2030-4a12%2012%200%200%201%2020%2010a10%2010%200%200%201%202%2014z%27%2F%3E%3Cpath%20transform%3D%27translate(160%20180)%20scale(0.9)%27%20d%3D%27M-30%2010a12%2012%200%200%201%208-20a16%2016%200%200%201%2030-4a12%2012%200%200%201%2020%2010a10%2010%200%200%201%202%2014z%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="nausicaa"] { --fundo:#ECEADF; --fundo2:#E2DFD0; --cartao:#F9F8F1; --cartao2:#EFEDE3; --texto:#22303A; --fraco:#5D6870; --gap:#2F6DB8; --gap-escuro:#D6E3F3; --violeta:#2E8A75; --ouro:#9C7420; --neon:#B8402F; --menta:#2E8A60; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%232F6DB8%27%20fill-opacity%3D%27.16%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%232F6DB8%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M10%20120q60-40%20120-10q30%2016%2030-10q0-20-20-16q-14%204-6%2016%27%2F%3E%3Cpath%20d%3D%27M30%20160q60-30%20110%200q24%2012%2026-8%27%2F%3E%3Cpath%20d%3D%27M60%2070q40-20%2080-4q20%208%2022-6%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); }
-  html[data-skin="totoro"] { --fundo:#E8ECDD; --fundo2:#DDE3CF; --cartao:#F8F8EE; --cartao2:#EEF1E2; --texto:#25301F; --fraco:#5E6955; --gap:#4E8A2A; --gap-escuro:#DCEBCF; --violeta:#4F6E86; --ouro:#8C7A2E; --neon:#B8452F; --menta:#3E8A3A; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%234E8A2A%27%20fill-opacity%3D%27.16%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20transform%3D%27translate(60%20140)%20rotate(-30)%27%3E%3Cpath%20d%3D%27M0-32q22%2016%200%2052q-22-36%200-52z%27%2F%3E%3Crect%20x%3D%27-1%27%20y%3D%27-26%27%20width%3D%272%27%20height%3D%2750%27%20fill%3D%27%230000%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate(120%20100)%20rotate(20)%27%3E%3Cpath%20d%3D%27M0-32q22%2016%200%2052q-22-36%200-52z%27%2F%3E%3Crect%20x%3D%27-1%27%20y%3D%27-26%27%20width%3D%272%27%20height%3D%2750%27%20fill%3D%27%230000%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate(160%20160)%20rotate(-10)%27%3E%3Cpath%20d%3D%27M0-32q22%2016%200%2052q-22-36%200-52z%27%2F%3E%3Crect%20x%3D%27-1%27%20y%3D%27-26%27%20width%3D%272%27%20height%3D%2750%27%20fill%3D%27%230000%27%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%27translate(100%20175)%20rotate(40)%27%3E%3Cpath%20d%3D%27M0-32q22%2016%200%2052q-22-36%200-52z%27%2F%3E%3Crect%20x%3D%27-1%27%20y%3D%27-26%27%20width%3D%272%27%20height%3D%2750%27%20fill%3D%27%230000%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M40%2040q5%208%200%2012q-5-4%200-12z%27%20transform%3D%27scale(1)%27%2F%3E%3Cpath%20d%3D%27M80%2020q5%208%200%2012q-5-4%200-12z%27%20transform%3D%27scale(1)%27%2F%3E%3Cpath%20d%3D%27M130%2030q5%208%200%2012q-5-4%200-12z%27%20transform%3D%27scale(1)%27%2F%3E%3Cpath%20d%3D%27M170%2060q5%208%200%2012q-5-4%200-12z%27%20transform%3D%27scale(1)%27%2F%3E%3Cpath%20d%3D%27M60%2080q5%208%200%2012q-5-4%200-12z%27%20transform%3D%27scale(1)%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="kitty"] { --fundo:#12060B; --fundo2:#180810; --cartao:#1E0A14; --cartao2:#2A0F1D; --texto:#FFF0F6; --fraco:#C99AB1; --gap:#FF5FA2; --gap-escuro:#3D0D24; --violeta:#FF9AC8; --ouro:#FFD21F; --neon:#FF1F4B; --menta:#6FE3B0; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23FF5FA2%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20transform%3D%27translate(48%2010)%20scale(3)%27%3E%3Cpath%20d%3D%27M24%2021C15%208%203%2010%204%2021C3%2032%2015%2034%2024%2021Z%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Cpath%20d%3D%27M24%2021C33%208%2045%2010%2044%2021C45%2032%2033%2034%2024%2021Z%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Cpath%20d%3D%27M22%2021C16%2015%209%2015%209%2021C9%2026%2015%2027%2022%2021Z%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Cpath%20d%3D%27M26%2021C32%2015%2039%2015%2039%2021C39%2026%2033%2027%2026%2021Z%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Cpath%20d%3D%27M21%2025L15%2043L19.5%2040.5L22.5%2045L24.5%2026Z%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Cpath%20d%3D%27M27%2025L33%2043L28.5%2040.5L25.5%2045L23.5%2026Z%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Crect%20x%3D%2719.5%27%20y%3D%2715.5%27%20width%3D%279%27%20height%3D%2711%27%20rx%3D%273.5%27%20fill%3D%27%23FF5FA2%27%2F%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%2717%27%20r%3D%271.6%27%20fill%3D%27%23FF5FA2%27%20opacity%3D%27.8%27%2F%3E%3C%2Fg%3E%3Cpath%20transform%3D%27translate(40%20150)%20scale(1.6)%27%20d%3D%27M0%206C-6-2-14%202-10%209L0%2018L10%209C14%202%206-2%200%206Z%27%2F%3E%3Cpath%20transform%3D%27translate(170%20160)%20scale(1.1)%27%20d%3D%27M0%206C-6-2-14%202-10%209L0%2018L10%209C14%202%206-2%200%206Z%27%2F%3E%3Cpath%20transform%3D%27translate(110%20186)%20scale(0.8)%27%20d%3D%27M0%206C-6-2-14%202-10%209L0%2018L10%209C14%202%206-2%200%206Z%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="kuromi"] { --fundo:#0A070F; --fundo2:#0F0A16; --cartao:#130D1B; --cartao2:#1C1428; --texto:#F6F0FB; --fraco:#A99CBB; --gap:#B57BFF; --gap-escuro:#2A163F; --violeta:#D7B8FF; --ouro:#FF6FB8; --neon:#FF3D8B; --menta:#7FE8C8; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23B57BFF%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20transform%3D%27translate(70%2060)%20scale(1.6)%27%20d%3D%27M0%200q-6-8-18-6q6%204%204%2010q-4-3-10%200q4%203%202%208q8-6%2022-4q14-2%2022%204q-2-5%202-8q-6-3-10%200q-2-6%204-10q-12-2-18%206z%27%2F%3E%3Cpath%20transform%3D%27translate(150%20120)%20scale(1.1)%27%20d%3D%27M0%200q-6-8-18-6q6%204%204%2010q-4-3-10%200q4%203%202%208q8-6%2022-4q14-2%2022%204q-2-5%202-8q-6-3-10%200q-2-6%204-10q-12-2-18%206z%27%2F%3E%3Cpath%20d%3D%27M60.0%20136.0L63.5%20145.2L73.3%20145.7L65.6%20151.8L68.2%20161.3L60.0%20155.9L51.8%20161.3L54.4%20151.8L46.7%20145.7L56.5%20145.2Z%27%2F%3E%3Cpath%20d%3D%27M170.0%2031.0L172.2%2036.9L178.6%2037.2L173.6%2041.2L175.3%2047.3L170.0%2043.8L164.7%2047.3L166.4%2041.2L161.4%2037.2L167.8%2036.9Z%27%2F%3E%3Cpath%20d%3D%27M120.0%20173.0L121.7%20177.6L126.7%20177.8L122.8%20180.9L124.1%20185.7L120.0%20182.9L115.9%20185.7L117.2%20180.9L113.3%20177.8L118.3%20177.6Z%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="tropa"] { --fundo:#050505; --fundo2:#090A09; --cartao:#0E0F0D; --cartao2:#171915; --texto:#ECEDE6; --fraco:#9A9E93; --gap:#D4B23A; --gap-escuro:#2C2408; --violeta:#9AA592; --ouro:#C9CCC6; --neon:#D7261E; --menta:#7FB069; --arte:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20fill%3D%27%23D4B23A%27%20fill-opacity%3D%27.14%27%3E%3Cpath%20fill-rule%3D%27evenodd%27%20d%3D%27M100%2022c-40%200-66%2026-66%2062c0%2022%2010%2036%2024%2044v22c0%206%204%2010%2010%2010h64c6%200%2010-4%2010-10v-22c14-8%2024-22%2024-44c0-36-26-62-66-62zM72%2078a17%2017%200%201%200%200.1%200zM128%2078a17%2017%200%201%200%200.1%200zM100%20104l-11%2022h22z%27%2F%3E%3Crect%20x%3D%2778%27%20y%3D%27160%27%20width%3D%278%27%20height%3D%2722%27%20rx%3D%273%27%2F%3E%3Crect%20x%3D%2796%27%20y%3D%27160%27%20width%3D%278%27%20height%3D%2724%27%20rx%3D%273%27%2F%3E%3Crect%20x%3D%27114%27%20y%3D%27160%27%20width%3D%278%27%20height%3D%2722%27%20rx%3D%273%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); }
-  html[data-skin="onepiece"] { --fundo:#061423; --fundo2:#0A1B2E; --cartao:#0E2238; --cartao2:#142C46; --texto:#F6EEDC; --fraco:#9FB0C0; --gap:#F2C230; --gap-escuro:#3A2C06; --violeta:#4FA8E0; --ouro:#F2C230; --neon:#D7322B; --menta:#5CD6A0; --arte:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20fill-opacity%3D%27.16%27%3E%3Cellipse%20cx%3D%27100%27%20cy%3D%27112%27%20rx%3D%2786%27%20ry%3D%2724%27%20fill%3D%27%23F2C230%27%2F%3E%3Cpath%20d%3D%27M52%20106q4-58%2048-58t48%2058z%27%20fill%3D%27%23F2C230%27%2F%3E%3Cpath%20d%3D%27M53%2098q47%2014%2094%200l1%2010q-48%2014-96%200z%27%20fill%3D%27%23D7322B%27%20fill-opacity%3D%27.9%27%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%234FA8E0%27%20stroke-opacity%3D%27.16%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M10%20160q15-12%2030%200t30%200t30%200t30%200t30%200t30%200%27%2F%3E%3Cpath%20d%3D%27M30%20182q15-12%2030%200t30%200t30%200t30%200t30%200%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); }
-  html[data-skin="minecraft"] { --fundo:#14110E; --fundo2:#1B1713; --cartao:#26221D; --cartao2:#312C26; --texto:#F2F2EE; --fraco:#A8A29A; --gap:#5FA83A; --gap-escuro:#21380F; --violeta:#4AEDD9; --ouro:#FCEE4B; --neon:#D93A2B; --menta:#80FF20; --arte:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2016%2013%27%20shape-rendering%3D%27crispEdges%27%20opacity%3D%27.16%27%3E%3Crect%20x%3D%2710%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%232BA99A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%232BA99A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%275%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%232BA99A%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%232BA99A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%275%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%232BA99A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%274%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%232BA99A%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%272%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%272%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234AEDD9%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%278%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%279%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%2710%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%2711%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238B5A2B%27%2F%3E%3C%2Fsvg%3E"); }
-  html[data-skin="stardew"] { --fundo:#F3E3B8; --fundo2:#E9D39C; --cartao:#FFF6DC; --cartao2:#F6E6BF; --texto:#3B2414; --fraco:#7A5A3A; --gap:#4F8F2A; --gap-escuro:#DDEBC4; --violeta:#3E7CB1; --ouro:#C98A12; --neon:#C0392B; --menta:#3F8E3A; --arte:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2020%2014%27%20shape-rendering%3D%27crispEdges%27%20opacity%3D%27.28%27%3E%3Crect%20x%3D%275%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%274%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%275%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%275%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23F2B11E%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2717%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2717%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23C0392B%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2717%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%23C0392B%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%234F8F2A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%278%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%279%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%2710%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%2711%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%2711%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%2711%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%237A4A22%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%271%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%272%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%274%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%275%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2717%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2718%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%2719%27%20y%3D%2712%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%236FB34A%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%271%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%272%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%274%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%275%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%276%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%277%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%278%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%279%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2711%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2712%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2713%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2717%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2718%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3Crect%20x%3D%2719%27%20y%3D%2713%27%20width%3D%271%27%20height%3D%271%27%20fill%3D%27%238A5A2B%27%2F%3E%3C%2Fsvg%3E"); }
+  /* Mesmo desenho do StereoHub Mobile 0.13 (Android): medidas em px = dp do app. */
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-  html, body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
-  body { min-height: 100dvh; padding: calc(env(safe-area-inset-top) + 14px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 24px) calc(env(safe-area-inset-left) + 16px); }
-  body::before { content: ""; position: fixed; right: -40px; bottom: -40px; width: 70vw; height: 70vw; max-width: 380px; max-height: 380px; background: var(--arte) no-repeat center / contain; pointer-events: none; z-index: 0; }
-  main { position: relative; z-index: 1; max-width: 560px; margin: 0 auto; }
+  html, body { margin: 0; background: var(--fundo); color: var(--texto); font: 14px/1.4 Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
+  body { min-height: 100dvh; padding: calc(env(safe-area-inset-top) + 28px) calc(env(safe-area-inset-right) + 20px) calc(env(safe-area-inset-bottom) + 24px) calc(env(safe-area-inset-left) + 20px); }
+  main { max-width: 560px; margin: 0 auto; }
   [hidden] { display: none !important; }
-  header { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
-  header img { width: 44px; height: 44px; border-radius: 12px; }
-  header .t { flex: 1; min-width: 0; }
-  header b { display: block; font-size: 22px; font-weight: 800; letter-spacing: -.01em; font-style: italic; }
-  header small { color: var(--fraco); font-size: 13px; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  button, input, select { font: inherit; color: inherit; }
-  .ico { background: var(--cartao2); border: 1px solid color-mix(in srgb, var(--texto) 12%, transparent); border-radius: 12px; width: 42px; height: 42px; display: grid; place-items: center; cursor: pointer; flex: none; }
-  .ico svg { width: 20px; height: 20px; }
-  .cards { display: grid; gap: 12px; }
-  .card { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; padding: 16px; border-radius: 18px; cursor: pointer; background: linear-gradient(135deg, var(--cartao2), var(--cartao)); border: 1px solid color-mix(in srgb, var(--cor, var(--gap)) 35%, transparent); position: relative; overflow: hidden; }
-  .card::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--cor, var(--gap)); }
-  .card:active { transform: scale(.985); }
-  .card .bola { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: color-mix(in srgb, var(--cor, var(--gap)) 18%, transparent); color: var(--cor, var(--gap)); flex: none; }
-  .card .bola svg { width: 26px; height: 26px; }
-  .card b { display: block; font-size: 17px; }
-  .card span { color: var(--fraco); font-size: 13.5px; }
-  .card.carregando { opacity: .6; pointer-events: none; }
-  .vazio, .aviso { background: var(--cartao); border-radius: 16px; padding: 16px; color: var(--fraco); font-size: 14px; }
-  .aviso { border: 1px solid color-mix(in srgb, var(--neon) 50%, transparent); color: var(--texto); margin-bottom: 14px; }
-  form { display: grid; gap: 12px; background: var(--cartao); border-radius: 18px; padding: 18px; border: 1px solid color-mix(in srgb, var(--texto) 10%, transparent); }
-  form h2 { margin: 0 0 4px; font-size: 20px; }
-  form p { margin: 0; color: var(--fraco); font-size: 14px; }
-  label { display: grid; gap: 6px; font-size: 13px; color: var(--fraco); }
-  input { background: var(--fundo); border: 1px solid color-mix(in srgb, var(--texto) 18%, transparent); border-radius: 12px; padding: 13px 14px; font-size: 16px; }
-  input:focus { outline: 2px solid var(--gap); outline-offset: 0; }
-  .bt { background: var(--gap); color: var(--fundo); border: 0; border-radius: 12px; padding: 14px; font-weight: 700; cursor: pointer; font-size: 16px; }
-  .bt.sec { background: var(--cartao2); color: var(--texto); }
-  .bt:disabled { opacity: .6; }
-  .erro { color: var(--neon); font-size: 14px; min-height: 1em; }
-  .rodape { margin-top: 26px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-  .rodape button { background: none; border: 0; color: var(--fraco); font-size: 14px; text-decoration: underline; cursor: pointer; padding: 8px; }
-  dialog { background: var(--cartao); color: var(--texto); border: 1px solid color-mix(in srgb, var(--texto) 14%, transparent); border-radius: 20px; padding: 18px; width: min(92vw, 420px); max-height: 80dvh; }
+  button, input { font: inherit; color: inherit; }
+  .topo { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .topo img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+  .topo .t { flex: 1; min-width: 0; }
+  .topo b { display: block; font-size: 24px; font-weight: 500; line-height: 1.15; }
+  .topo small { display: block; color: var(--fraco); font-size: 13px; margin-top: 2px; }
+  .qd { height: 44px; border: 0; border-radius: 10px; background: var(--cartao2); cursor: pointer; flex: none; font-size: 14px; font-weight: 500; letter-spacing: .03em; }
+  .qd.ic { width: 44px; font-size: 20px; } .qd.sair { width: 64px; text-transform: uppercase; }
+  .cards { display: grid; gap: 14px; }
+  .card { background: var(--cartao); border: 1px solid color-mix(in srgb, var(--fraco) 25%, transparent); border-radius: 14px; padding: 16px 18px; }
+  .card .cab { display: flex; align-items: center; gap: 14px; }
+  .card .bola { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; flex: none; background: var(--cor, var(--destaque)); }
+  .card b { display: block; font-size: 16px; font-weight: 500; }
+  .card small { display: block; font-size: 12px; color: var(--fraco); }
+  .card p { margin: 12px 0 12px; font-size: 12px; color: var(--fraco); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .abrir { height: 40px; padding: 0 24px; border: 0; border-radius: 14px; background: var(--cor, var(--destaque)); color: var(--sobre); font-size: 14px; font-weight: 500; cursor: pointer; }
+  .abrir:disabled { opacity: .6; }
+  .aviso { background: var(--cartao); border: 1px solid color-mix(in srgb, var(--fraco) 25%, transparent); border-radius: 14px; padding: 16px 18px; color: var(--texto); font-size: 14px; margin-bottom: 14px; }
+  .instalar { border-color: var(--destaque); }
+  .rodape { margin-top: 18px; font-size: 12px; color: var(--fraco); }
+  form { display: grid; gap: 4px; }
+  form h2 { margin: 0; font-size: 26px; font-weight: 500; }
+  form .sub { margin: 4px 0 18px; font-size: 14px; color: var(--texto); opacity: .85; }
+  input { height: 56px; background: transparent; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--fraco) 60%, transparent); border-radius: 0; padding: 14px 4px 6px; font-size: 16px; color: var(--texto); outline: none; }
+  input::placeholder { color: var(--fraco); }
+  input:focus { border-bottom: 2px solid var(--destaque); }
+  .nota { font-size: 12px; color: var(--fraco); margin: 8px 0 4px; }
+  .principal { height: 64px; border: 0; border-radius: 14px; background: var(--destaque); color: var(--sobre); font-size: 16px; font-weight: 500; margin-top: 16px; cursor: pointer; }
+  .secundario { height: 52px; border: 0; border-radius: 14px; background: var(--cartao2); color: var(--texto); font-size: 16px; font-weight: 500; margin-top: 10px; cursor: pointer; }
+  .principal:disabled { opacity: .6; }
+  .erro { color: var(--alerta); font-size: 14px; min-height: 1.2em; margin-top: 8px; }
+  dialog { background: var(--cartao); color: var(--texto); border: 0; border-radius: 16px; padding: 18px; width: min(92vw, 420px); max-height: 82dvh; }
   dialog::backdrop { background: rgba(0,0,0,.6); }
-  dialog h3 { margin: 0 0 12px; }
-  .skins { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; max-height: 55dvh; overflow-y: auto; }
-  .skins button { padding: 12px 10px; border-radius: 12px; border: 2px solid transparent; cursor: pointer; text-align: left; font-size: 14px; font-weight: 600; }
-  .skins button[aria-pressed="true"] { border-color: var(--texto); }
-  .skins i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
-  .dica { margin-top: 18px; font-size: 13px; color: var(--fraco); text-align: center; }
-  .link { background: none; border: 0; padding: 4px; color: var(--gap); font-weight: 700; text-decoration: underline; cursor: pointer; font-size: 14px; }
+  dialog h3 { margin: 0 0 8px; font-weight: 500; font-size: 20px; }
+  dialog h4 { margin: 14px 0 6px; font-size: 12px; color: var(--fraco); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; }
+  .skins { max-height: 58dvh; overflow-y: auto; }
+  .skins button { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; margin-bottom: 6px; border-radius: 10px; border: 2px solid transparent; cursor: pointer; font-size: 14px; font-weight: 500; }
+  .skins button[aria-pressed="true"] { border-color: var(--destaque); }
+  .skins i { width: 14px; height: 14px; border-radius: 50%; flex: none; }
 </style>
 </head>
 <body>
 <main>
-  <header>
-    <img src="icone-192.png" alt="">
-    <div class="t"><b>StereoHub</b><small id="quem">Seus apps da Stereo</small></div>
-    <button class="ico" id="btSkin" aria-label="Escolher skin" title="Skin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 0 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A5.6 5.6 0 0 0 22 9.8C22 5.5 17.5 2 12 2z"/></svg></button>
-  </header>
+  <div class="aviso instalar" id="dicaInstalar" hidden><b>Instale no iPhone:</b> toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>. Assim ele abre como app, com o ícone do S.</div>
 
-  <div class="aviso" id="dicaInstalar" hidden><b>Instale no iPhone:</b> toque em <b>Compartilhar</b> <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-3px"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg> e depois em <b>Adicionar à Tela de Início</b>. Assim ele abre como app, com o ícone do S.</div>
   <section id="telaEntrar" hidden>
     <form id="fEntrar">
-      <h2>Entrar</h2>
-      <p>Use a mesma conta do StereoHub do PC.</p>
-      <label>Usuário<input id="eUsuario" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></label>
-      <label>Senha<input id="eSenha" type="password" autocomplete="current-password" required></label>
+      <h2>StereoHub Mobile</h2>
+      <div class="sub">Entre com a mesma conta do StereoHub do PC.</div>
+      <input id="eUsuario" placeholder="Usuário" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+      <input id="eSenha" type="password" placeholder="Senha" autocomplete="current-password" required>
       <div class="erro" id="eErro"></div>
-      <button class="bt" id="eBt">Entrar</button>
+      <button class="principal" id="eBt">Entrar</button>
+      <button type="button" class="secundario" id="irCriar">Criar conta</button>
     </form>
-    <div class="dica">Ainda não tem conta? <button type="button" class="link" id="irCriar">Criar conta</button></div>
   </section>
 
   <section id="telaCriar" hidden>
     <form id="fCriar">
       <h2>Criar conta</h2>
-      <p>Depois de criar, o typed recebe um aviso e libera os apps para você. A mesma conta vale no StereoHub do PC.</p>
-      <label>Seu nome (aparece para os amigos)<input id="cNome" maxlength="40" autocomplete="nickname" required></label>
-      <label>Usuário (para entrar)<input id="cUsuario" maxlength="24" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></label>
-      <p>3 a 24 caracteres: letras minúsculas, números, ponto, traço ou _.</p>
-      <label>E-mail<input id="cEmail" type="email" maxlength="200" autocomplete="email" autocapitalize="none" required></label>
-      <p>É por ele que você fica sabendo da liberação e recupera a senha.</p>
-      <label>Senha<input id="cSenha" type="password" autocomplete="new-password" required></label>
-      <label>Repita a senha<input id="cSenha2" type="password" autocomplete="new-password" required></label>
-      <p>Pelo menos 8 caracteres, com letra maiúscula, minúscula, número e símbolo.</p>
+      <div class="sub">Depois de criar, a conta espera o typed liberar.</div>
+      <input id="cNome" placeholder="Seu nome" maxlength="40" autocomplete="nickname" required>
+      <input id="cUsuario" placeholder="Usuário (minúsculas, sem espaço)" maxlength="24" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+      <input id="cEmail" type="email" placeholder="E-mail" maxlength="200" autocomplete="email" autocapitalize="none" required>
+      <input id="cSenha" type="password" placeholder="Senha" autocomplete="new-password" required>
+      <input id="cSenha2" type="password" placeholder="Repita a senha" autocomplete="new-password" required>
+      <div class="nota">Senha: 8 ou mais caracteres, com maiúscula, minúscula, número e símbolo.</div>
       <div class="erro" id="cErro"></div>
-      <button class="bt" id="cBt">Criar conta</button>
+      <button class="principal" id="cBt">Criar conta</button>
+      <button type="button" class="secundario" id="irEntrar">Já tenho conta</button>
     </form>
-    <div class="dica">Já tem conta? <button type="button" class="link" id="irEntrar">Entrar</button></div>
   </section>
 
   <section id="telaSenha" hidden>
     <form id="fSenha">
-      <h2>Crie sua senha</h2>
-      <p>Sua conta está com uma senha provisória. Escolha uma nova para continuar.</p>
-      <label>Senha atual (a provisória)<input id="sAtual" type="password" autocomplete="current-password" required></label>
-      <label>Senha nova<input id="sNova" type="password" autocomplete="new-password" required></label>
-      <label>Repita a senha nova<input id="sNova2" type="password" autocomplete="new-password" required></label>
-      <p>Pelo menos 8 caracteres, com letra maiúscula, minúscula, número e símbolo.</p>
+      <h2>Nova senha</h2>
+      <div class="sub">Sua conta está com uma senha provisória. Escolha uma nova para continuar.</div>
+      <input id="sAtual" type="password" placeholder="Senha atual (a provisória)" autocomplete="current-password" required>
+      <input id="sNova" type="password" placeholder="Senha nova" autocomplete="new-password" required>
+      <input id="sNova2" type="password" placeholder="Repita a senha nova" autocomplete="new-password" required>
+      <div class="nota">Senha: 8 ou mais caracteres, com maiúscula, minúscula, número e símbolo.</div>
       <div class="erro" id="sErro"></div>
-      <button class="bt" id="sBt">Salvar senha</button>
+      <button class="principal" id="sBt">Salvar senha</button>
     </form>
   </section>
 
   <section id="telaInicio" hidden>
+    <div class="topo">
+      <img src="icone-192.png" alt="">
+      <div class="t"><b>StereoHub Mobile</b><small id="quem">Olá.</small></div>
+      <button class="qd ic" id="btSkin" aria-label="Escolher skin">🎨</button>
+      <button class="qd sair" id="btSair">Sair</button>
+    </div>
     <div class="aviso" id="avisoConta" hidden></div>
     <div class="cards" id="cards"></div>
-    <div class="rodape"><button id="btAtualizar">Atualizar</button><button id="btSair">Sair</button></div>
+    <div class="rodape" id="rodape"></div>
   </section>
 </main>
 
 <dialog id="dSkin">
   <h3>Skin</h3>
   <div class="skins" id="skins"></div>
-  <form method="dialog" style="background:none;border:0;padding:12px 0 0"><button class="bt sec">Fechar</button></form>
+  <form method="dialog"><button class="secundario">Fechar</button></form>
 </dialog>
 
 <script>
+const VERSAO = 'iPhone 0.13';
 const CONTA = 'https://conta.stereohub.workers.dev';
 const LINKS = { gap: 'https://gap.stereohub.workers.dev', live: 'https://live.stereohub.workers.dev' };
-const SKINS = [["normal","Normal","#070A14","#2DE2C8","#EAF0FF"],["padrao","Eva · NERV","#040404","#FF7A00","#F3EADC"],["misato","Eva · Misato","#07050B","#E3243B","#EFE8F6"],["ritsuko","Eva · Ritsuko","#050505","#E8C86A","#F4F1EA"],["asuka","Eva · Asuka","#080303","#F0272F","#FFEDE8"],["shinji","Eva · Shinji","#050309","#8CFF3F","#EEEAF8"],["rei","Eva · Rei","#04060A","#6FB7FF","#EAF2FF"],["chihiro","Ghibli · Chihiro","#EFE6D6","#B8372E","#2B2622"],["castelo","Ghibli · Castelo","#E9ECF0","#C9621E","#26303B"],["porco","Ghibli · Porco Rosso","#E6EEF2","#C0302A","#1E2A33"],["nausicaa","Ghibli · Nausicaä","#ECEADF","#2F6DB8","#22303A"],["totoro","Ghibli · Totoro","#E8ECDD","#4E8A2A","#25301F"],["kitty","Hello Kitty","#12060B","#FF5FA2","#FFF0F6"],["kuromi","Kuromi","#0A070F","#B57BFF","#F6F0FB"],["tropa","Tropa de Elite","#050505","#D4B23A","#ECEDE6"],["onepiece","One Piece","#061423","#F2C230","#F6EEDC"],["minecraft","Minecraft","#14110E","#5FA83A","#F2F2EE"],["stardew","Stardew","#F3E3B8","#4F8F2A","#3B2414"]];
-const $ = (id) => document.getElementById(id);
-const ICONES = {
-  tela: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m10 8 4 2.5-4 2.5z" fill="currentColor"/></svg>',
-  clipe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>',
-  hist: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>',
-  com: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2A5 5 0 0 1 21.5 19"/></svg>',
-};
+// Iguais ao Visual.java do app de Android: família, id, nome, "fundo fundo2 cartao cartao2 texto fraco destaque destaqueEscuro violeta ouro alerta menta".
+const SKINS = [["","normal","Normal","#15191F #1A1F33 #1C2136 #262C45 #EDEDF2 #9AA0B4 #B8262E #8A1C24 #7F95E0 #E0A75A #E07070 #4CC283"],["Eva","nerv","Clássica NERV","#040404 #080706 #0A0908 #12100D #F3EADC #A39683 #FF7A00 #2B1500 #A27BFF #FFC21A #F2251E #3DFF8A"],["Eva","misato","Misato","#07050B #0B0812 #100B18 #181024 #EFE8F6 #A497B4 #E3243B #3A0A12 #A06BFF #B98CFF #FF4D5E #3DFF8A"],["Eva","ritsuko","Ritsuko","#050505 #09090A #0E0E0F #171718 #F4F1EA #A8A39A #E8C86A #2E2610 #9FB4FF #F7F4EC #E65050 #5BE08C"],["Eva","asuka","Asuka","#080303 #0E0505 #140707 #1F0B0B #FFEDE8 #B9958D #F0272F #3A0709 #FF9A3C #FF8A1F #FF5A2A #5BE08C"],["Eva","shinji","Shinji","#050309 #0A0612 #0F0A1A #181028 #EEEAF8 #A49CBA #8CFF3F #16300A #A06BFF #B48CFF #FF4A6A #8CFF3F"],["Eva","rei","Rei","#04060A #070B12 #0B1119 #121B27 #EAF2FF #93A3B8 #6FB7FF #0B2338 #B9C8FF #F2F6FF #FF3B47 #5BE0B0"],["Ghibli","chihiro","A Viagem de Chihiro","#EFE6D6 #E8DDCA #FBF6EC #F3EBDD #2B2622 #6E655A #B8372E #F4D9D3 #3F7F73 #A8741A #C2342B #2F7D58"],["Ghibli","castelo","O Castelo Animado","#E9ECF0 #DFE4EA #F8F8F4 #EEF0EE #26303B #5F6A75 #C9621E #F6DFCB #3D6E9E #9C7A1E #C2402A #3F8A45"],["Ghibli","porco","Porco Rosso","#E6EEF2 #DAE6EC #F7F9F7 #ECF1F1 #1E2A33 #56656F #C0302A #F5D6D3 #1F6E9E #8A6B2A #C0302A #2F8460"],["Ghibli","nausicaa","Nausicaä","#ECEADF #E2DFD0 #F9F8F1 #EFEDE3 #22303A #5D6870 #2F6DB8 #D6E3F3 #2E8A75 #9C7420 #B8402F #2E8A60"],["Ghibli","totoro","Meu Amigo Totoro","#E8ECDD #DDE3CF #F8F8EE #EEF1E2 #25301F #5E6955 #4E8A2A #DCEBCF #4F6E86 #8C7A2E #B8452F #3E8A3A"],["Outras","kitty","Hello Kitty","#12060B #180810 #1E0A14 #2A0F1D #FFF0F6 #C99AB1 #FF5FA2 #3D0D24 #FF9AC8 #FFD21F #FF1F4B #6FE3B0"],["Outras","kuromi","Kuromi","#0A070F #0F0A16 #130D1B #1C1428 #F6F0FB #A99CBB #B57BFF #2A163F #D7B8FF #FF6FB8 #FF3D8B #7FE8C8"],["Outras","onepiece","One Piece","#061423 #0A1B2E #0E2238 #142C46 #F6EEDC #9FB0C0 #F2C230 #3A2C06 #4FA8E0 #F2C230 #D7322B #5CD6A0"],["Outras","tropa","Tropa de Elite","#050505 #090A09 #0E0F0D #171915 #ECEDE6 #9A9E93 #D4B23A #2C2408 #9AA592 #C9CCC6 #D7261E #7FB069"],["Inverno","nevasca","Nevasca","#070D14 #0F1C2A #132233 #1C3047 #EEF6FF #9FB3C8 #5FB8F0 #12324A #A9C8FF #FFE3A3 #FF6B6B #7FE8C8"],["Jogos","minecraft","Minecraft","#14110E #1B1713 #26221D #312C26 #F2F2EE #A8A29A #5FA83A #21380F #4AEDD9 #FCEE4B #D93A2B #80FF20"],["Jogos","stardew","Stardew Valley","#F3E3B8 #E9D39C #FFF6DC #F6E6BF #3B2414 #7A5A3A #4F8F2A #DDEBC4 #3E7CB1 #C98A12 #C0392B #3F8E3A"]];
 const CARTOES = [
-  { serv: 'live', ir: '', nome: 'Stereo Screen', txt: 'Assista quem está transmitindo', ico: 'tela', cor: 'var(--neon)' },
-  { serv: 'gap', ir: '#/biblioteca', nome: 'Meus clipes', txt: 'Seus clipes e lances no GAP', ico: 'clipe', cor: 'var(--gap)' },
-  { serv: 'gap', ir: '#/historico', nome: 'Histórico', txt: 'Suas partidas: PDL, nota e APM', ico: 'hist', cor: 'var(--violeta)' },
-  { serv: 'gap', ir: '#/comunidade', nome: 'Plays da comunidade', txt: 'Os melhores lances da galera', ico: 'com', cor: 'var(--ouro)' },
+  { serv: 'live', ir: '', ico: '🖥', cor: '#B8262E', nome: 'Stereo Screen', curta: 'assistir às transmissões', det: 'Entre nas salas e assista ao vivo, com a sua conta.' },
+  { serv: 'gap', ir: '#/biblioteca', ico: '🎮', cor: '#2E7D9A', nome: 'Meus clipes', curta: 'clipes e comunidade do GAP', det: 'Seus clipes, montagens e o que a comunidade publicou.' },
+  { serv: 'gap', ir: '#/historico', ico: '📈', cor: '#5A4FA0', nome: 'Histórico', curta: 'suas partidas no GAP', det: 'Elo, PDL e as partidas recentes, com os seus amigos.' },
 ];
-const ERROS_CRIAR = { usuario_invalido: 'Usuário inválido: use 3 a 24 caracteres, só letras minúsculas, números, ponto, traço ou _.', usuario_existe: 'Esse usuário já existe. Escolha outro.',
-  email_obrigatorio: 'Informe um e-mail.', email_invalido: 'Esse e-mail não parece válido.', email_existe: 'Já existe uma conta com esse e-mail.', nome_invalido: 'Informe seu nome.',
-  muitos_cadastros: 'Muitas contas criadas desta internet agora. Tente de novo daqui a 1 hora.', muitas_tentativas: 'Muitas tentativas. Espere alguns minutos e tente de novo.' };
 const ERROS = { login_errado: 'Usuário ou senha errados.', muitas_tentativas: 'Muitas tentativas. Espere alguns minutos e tente de novo.', bloqueado: 'Esta conta está bloqueada.',
-  senha_atual_errada: 'A senha atual (provisória) está errada.', sem_acesso: 'Sua conta não tem esse serviço liberado.' };
-
-let token = localStorage.getItem('shToken') || '';
-let conta = null;
+  senha_atual_errada: 'A senha atual (provisória) está errada.', sem_acesso: 'Sua conta não tem esse serviço liberado.',
+  usuario_invalido: 'Usuário inválido: use 3 a 24 caracteres, só letras minúsculas, números, ponto, traço ou _.', usuario_existe: 'Esse usuário já existe. Escolha outro.',
+  email_obrigatorio: 'Informe um e-mail.', email_invalido: 'Esse e-mail não parece válido.', email_existe: 'Já existe uma conta com esse e-mail.', nome_invalido: 'Informe seu nome.',
+  muitos_cadastros: 'Muitas contas criadas desta internet agora. Tente de novo daqui a 1 hora.' };
+const SENHA_RUIM = 'Essa senha não serve: use 8 ou mais caracteres, com maiúscula, minúscula, número e símbolo, sem ser óbvia nem parecida com o usuário.';
+const $ = (id) => document.getElementById(id);
+let token = localStorage.getItem('shToken') || '', conta = null, skin = SKINS[0];
 
 async function api(m, rota, corpo) {
   const r = await fetch(CONTA + rota, { method: m, headers: { 'content-type': 'application/json', ...(token ? { authorization: 'Bearer ' + token } : {}) }, body: corpo ? JSON.stringify(corpo) : undefined });
   let j = {}; try { j = await r.json(); } catch {}
   return { s: r.status, j };
 }
+const msgErro = (e, padrao) => ERROS[e] || (String(e || '').startsWith('senha') ? SENHA_RUIM : padrao);
 function tela(id) { for (const t of ['telaEntrar', 'telaCriar', 'telaSenha', 'telaInicio']) $(t).hidden = t !== id; }
 
+// ----- skins -----
+const luz = (h) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+const sobre = (h) => (luz(h) > 0.6 ? '#111111' : '#FFFFFF');
+function aplicarSkin(id) {
+  skin = SKINS.find((s) => s[1] === id) || SKINS[0];
+  const k = skin[3].split(' '), st = document.documentElement.style;
+  ['fundo', 'fundo2', 'cartao', 'cartao2', 'texto', 'fraco', 'destaque', 'destaque-escuro', 'violeta', 'ouro', 'alerta', 'menta'].forEach((n, i) => st.setProperty('--' + n, k[i]));
+  st.setProperty('--sobre', sobre(k[6]));
+  document.documentElement.style.colorScheme = luz(k[0]) > 0.5 ? 'light' : 'dark';
+  document.querySelector('meta[name="theme-color"]').content = k[0];
+  localStorage.setItem('shSkin', skin[1]);
+  for (const b of $('skins').querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.k === skin[1]);
+  if (conta) mostrarInicio();
+}
+let fam = null;
+for (const s of SKINS) {
+  if (s[0] !== fam) { fam = s[0]; $('skins').append(Object.assign(document.createElement('h4'), { textContent: fam || 'Padrão' })); }
+  const k = s[3].split(' '), b = document.createElement('button');
+  b.dataset.k = s[1]; b.style.cssText = `background:${k[2]};color:${k[4]}`;
+  b.innerHTML = `<i style="background:${k[6]}"></i>`; b.append(s[2]);
+  b.onclick = () => aplicarSkin(s[1]);
+  $('skins').append(b);
+}
+$('btSkin').onclick = () => $('dSkin').showModal();
+
+// ----- início -----
 function mostrarInicio() {
-  $('quem').textContent = 'Oi, ' + (conta.nome || conta.usuario);
-  const meus = conta.status === 'liberado' ? conta.servicos || [] : [];
-  const av = $('avisoConta');
-  av.hidden = conta.status === 'liberado';
-  if (conta.status === 'pendente') av.textContent = 'Sua conta está esperando o typed liberar. Assim que ele liberar, os apps aparecem aqui.';
-  else if (conta.status === 'recusado') av.textContent = 'Seu cadastro não foi aceito. Fale com o typed.';
+  $('quem').textContent = `Olá, ${conta.nome || conta.usuario}.`;
+  const liberado = conta.status === 'liberado', meus = liberado ? conta.servicos || [] : [];
+  const av = $('avisoConta'); av.hidden = liberado;
+  av.textContent = conta.status === 'recusado' ? 'Seu cadastro não foi aceito. Fale com o typed.' : 'Sua conta está esperando o typed liberar. Abra o app de novo depois que ele aprovar.';
   const box = $('cards'); box.innerHTML = '';
-  const lista = CARTOES.filter((c) => meus.includes(c.serv));
-  if (!lista.length && conta.status === 'liberado') box.innerHTML = '<div class="vazio">Nenhum app liberado para sua conta ainda. Peça para o typed liberar o Stereo Screen ou o GAP.</div>';
-  for (const c of lista) {
-    const b = document.createElement('button');
-    b.className = 'card'; b.style.setProperty('--cor', c.cor);
-    b.innerHTML = `<div class="bola">${ICONES[c.ico]}</div><div><b></b><span></span></div>`;
-    b.querySelector('b').textContent = c.nome; b.querySelector('span').textContent = c.txt;
-    b.onclick = () => abrir(c, b);
-    box.append(b);
+  const normal = skin[1] === 'normal';
+  for (const c of CARTOES.filter((c) => meus.includes(c.serv))) {
+    const d = document.createElement('div'); d.className = 'card';
+    if (normal) { d.style.setProperty('--cor', c.cor); d.style.setProperty('--sobre', sobre(c.cor)); }
+    d.innerHTML = '<div class="cab"><div class="bola"></div><div><b></b><small></small></div></div><p></p><button class="abrir">Abrir</button>';
+    d.querySelector('.bola').textContent = c.ico; d.querySelector('b').textContent = c.nome; d.querySelector('small').textContent = c.curta; d.querySelector('p').textContent = c.det;
+    const bt = d.querySelector('.abrir'); bt.onclick = () => abrir(c, bt);
+    box.append(d);
   }
+  if (liberado && !box.children.length) box.innerHTML = '<div class="aviso">Nenhum app liberado para sua conta ainda. Fale com o typed.</div>';
+  $('rodape').textContent = `Skin: ${skin[2]} · app ${VERSAO}`;
   tela('telaInicio');
 }
-// Pede ao servidor de contas um código de uso único e abre o serviço já entrando com ele (o código vale uma vez e por pouco tempo).
-async function abrir(c, el) {
-  el.classList.add('carregando');
+// Código de uso único do servidor de contas: o serviço abre já com a conta (o código vale uma vez e por pouco tempo).
+async function abrir(c, bt) {
+  bt.disabled = true;
   try {
     const r = await api('POST', '/api/codigo', { servico: c.serv });
     if (r.s === 401) return sair();
-    if (!r.j.ok) { alert(ERROS[r.j.erro] || 'Não deu para abrir agora. Tente de novo.'); return; }
+    if (!r.j.ok) { alert(msgErro(r.j.erro, 'Não deu para abrir agora. Tente de novo.')); return; }
     location.href = `${LINKS[c.serv]}/entrar?c=${encodeURIComponent(r.j.codigo)}${c.ir}`;
   } catch { alert('Sem conexão com o StereoHub. Confira a internet e tente de novo.'); }
-  finally { setTimeout(() => el.classList.remove('carregando'), 1500); }
+  finally { setTimeout(() => { bt.disabled = false; }, 1500); }
 }
 async function carregar() {
   if (!token) { tela('telaEntrar'); return; }
@@ -218,34 +218,22 @@ async function carregar() {
     conta = r.j.conta;
     if (conta.trocarSenha) { tela('telaSenha'); return; }
     mostrarInicio();
-  } catch { if (conta) mostrarInicio(); else { tela('telaInicio'); $('cards').innerHTML = '<div class="vazio">Sem conexão com o StereoHub. Confira a internet e toque em Atualizar.</div>'; } }
+  } catch { if (conta) mostrarInicio(); else { conta = { nome: '', usuario: '', status: 'liberado', servicos: [] }; mostrarInicio(); $('cards').innerHTML = '<div class="aviso">Sem conexão com o StereoHub. Confira a internet e abra o app de novo.</div>'; conta = null; } }
 }
 async function sair() {
   if (token) { try { await api('POST', '/api/sair'); } catch {} }
-  token = ''; conta = null; localStorage.removeItem('shToken');
-  $('quem').textContent = 'Seus apps da Stereo'; tela('telaEntrar');
+  token = ''; conta = null; localStorage.removeItem('shToken'); tela('telaEntrar');
 }
+function guardar(tk) { token = tk; localStorage.setItem('shToken', tk); }
+
 $('fEntrar').onsubmit = async (ev) => {
   ev.preventDefault(); $('eErro').textContent = ''; $('eBt').disabled = true;
   try {
-    const r = await api('POST', '/api/entrar', { usuario: $('eUsuario').value.trim(), senha: $('eSenha').value, aparelho: 'iPhone (StereoHub)' });
-    if (!r.j.ok) { $('eErro').textContent = ERROS[r.j.erro] || 'Não deu para entrar agora.'; return; }
-    token = r.j.token; localStorage.setItem('shToken', token); $('eSenha').value = '';
-    await carregar();
+    const r = await api('POST', '/api/entrar', { usuario: $('eUsuario').value.trim().toLowerCase(), senha: $('eSenha').value, aparelho: 'iPhone (StereoHub)' });
+    if (!r.j.ok) { $('eErro').textContent = msgErro(r.j.erro, 'Não deu para entrar agora.'); return; }
+    guardar(r.j.token); $('eSenha').value = ''; await carregar();
   } catch { $('eErro').textContent = 'Sem conexão com o StereoHub.'; }
   finally { $('eBt').disabled = false; }
-};
-$('fSenha').onsubmit = async (ev) => {
-  ev.preventDefault(); $('sErro').textContent = '';
-  if ($('sNova').value !== $('sNova2').value) { $('sErro').textContent = 'As duas senhas novas não estão iguais.'; return; }
-  $('sBt').disabled = true;
-  try {
-    const r = await api('POST', '/api/senha', { atual: $('sAtual').value, nova: $('sNova').value });
-    if (!r.j.ok) { $('sErro').textContent = ERROS[r.j.erro] || 'Essa senha não serve: use pelo menos 8 caracteres, com maiúscula, minúscula, número e símbolo, e diferente do seu usuário.'; return; }
-    for (const i of ['sAtual', 'sNova', 'sNova2']) $(i).value = '';
-    await carregar();
-  } catch { $('sErro').textContent = 'Sem conexão com o StereoHub.'; }
-  finally { $('sBt').disabled = false; }
 };
 $('irCriar').onclick = () => { $('cErro').textContent = ''; tela('telaCriar'); };
 $('irEntrar').onclick = () => tela('telaEntrar');
@@ -255,35 +243,29 @@ $('fCriar').onsubmit = async (ev) => {
   $('cBt').disabled = true;
   try {
     const r = await api('POST', '/api/cadastro', { nome: $('cNome').value.trim(), usuario: $('cUsuario').value.trim().toLowerCase(), email: $('cEmail').value.trim(), senha: $('cSenha').value });
-    if (!r.j.ok) { $('cErro').textContent = ERROS_CRIAR[r.j.erro] || (String(r.j.erro || '').startsWith('senha') ? 'Essa senha não serve: use pelo menos 8 caracteres, com maiúscula, minúscula, número e símbolo, sem ser óbvia nem parecida com o usuário.' : 'Não deu para criar a conta agora.'); return; }
-    token = r.j.token; localStorage.setItem('shToken', token);
-    for (const i of ['cSenha', 'cSenha2']) $(i).value = '';
-    await carregar();
+    if (!r.j.ok) { $('cErro').textContent = msgErro(r.j.erro, 'Não deu para criar a conta agora.'); return; }
+    guardar(r.j.token); $('cSenha').value = $('cSenha2').value = ''; await carregar();
   } catch { $('cErro').textContent = 'Sem conexão com o StereoHub.'; }
   finally { $('cBt').disabled = false; }
 };
+$('fSenha').onsubmit = async (ev) => {
+  ev.preventDefault(); $('sErro').textContent = '';
+  if ($('sNova').value !== $('sNova2').value) { $('sErro').textContent = 'As duas senhas novas não estão iguais.'; return; }
+  $('sBt').disabled = true;
+  try {
+    const r = await api('POST', '/api/senha', { atual: $('sAtual').value, nova: $('sNova').value });
+    if (!r.j.ok) { $('sErro').textContent = msgErro(r.j.erro, SENHA_RUIM); return; }
+    for (const i of ['sAtual', 'sNova', 'sNova2']) $(i).value = '';
+    await carregar();
+  } catch { $('sErro').textContent = 'Sem conexão com o StereoHub.'; }
+  finally { $('sBt').disabled = false; }
+};
 $('btSair').onclick = () => { if (confirm('Sair da sua conta neste celular?')) sair(); };
-$('btAtualizar').onclick = carregar;
 
-// Skins: as mesmas do StereoHub do PC e do GAP; fica guardada neste aparelho.
-function aplicarSkin(k) {
-  document.documentElement.dataset.skin = k; localStorage.setItem('shSkin', k);
-  const cor = getComputedStyle(document.documentElement).getPropertyValue('--fundo').trim();
-  document.querySelector('meta[name="theme-color"]').content = cor || '#040404';
-  for (const b of $('skins').children) b.setAttribute('aria-pressed', b.dataset.k === k);
-}
-for (const [k, nome, fundo, cor, texto] of SKINS) {
-  const b = document.createElement('button'); b.dataset.k = k;
-  b.style.cssText = `background:${fundo};color:${texto}`;
-  b.innerHTML = `<i style="background:${cor}"></i>`; b.append(nome);
-  b.onclick = () => aplicarSkin(k);
-  $('skins').append(b);
-}
-$('btSkin').onclick = () => $('dSkin').showModal();
-aplicarSkin(localStorage.getItem('shSkin') || 'normal');
-document.addEventListener('visibilitychange', () => { if (!document.hidden && token) carregar(); });
-// No Safari do iPhone (fora do app instalado), mostra como instalar.
 $('dicaInstalar').hidden = !(/iPhone|iPad|iPod/.test(navigator.userAgent) && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches);
+const guardada = localStorage.getItem('shSkin');
+aplicarSkin(SKINS.some((s) => s[1] === guardada) ? guardada : 'normal');
+document.addEventListener('visibilitychange', () => { if (!document.hidden && token) carregar(); });
 carregar();
 </script>
 </body>
