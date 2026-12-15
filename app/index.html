@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-skin="padrao">
+<html lang="pt-BR" data-skin="normal">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>StereoHub</title>
-<meta name="theme-color" content="#040404">
+<meta name="theme-color" content="#070A14">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -15,6 +15,7 @@
 <link rel="icon" href="icone-192.png">
 <style>
   :root { color-scheme: dark; --fundo:#040404; --cartao:#0A0908; --cartao2:#12100D; --texto:#F3EADC; --fraco:#A39683; --gap:#FF7A00; --gap-escuro:#2B1500; --ouro:#FFC21A; --neon:#F2251E; --menta:#3DFF8A; --violeta:#A27BFF; --arte:none; }
+  html[data-skin="normal"] { --fundo:#070A14; --cartao:#10162C; --cartao2:#141B36; --texto:#EAF0FF; --fraco:#8A93B8; --gap:#2DE2C8; --gap-escuro:#0B3B37; --ouro:#FFC857; --neon:#FF2D2D; --menta:#3DFF8A; --violeta:#8B7BFF; --arte:none; }
   html[data-skin="misato"] { --fundo:#07050B; --fundo2:#0B0812; --cartao:#100B18; --cartao2:#181024; --texto:#EFE8F6; --fraco:#A497B4; --gap:#E3243B; --gap-escuro:#3A0A12; --violeta:#A06BFF; --ouro:#B98CFF; --neon:#FF4D5E; --menta:#3DFF8A; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23E3243B%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M118%2040h20v34h30v20h-30v66h-20V94H88V74h30z%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%27120%27%20width%3D%2770%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2716%27%20y%3D%27134%27%20width%3D%2762%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2722%27%20y%3D%27148%27%20width%3D%2754%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2728%27%20y%3D%27162%27%20width%3D%2746%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3Crect%20x%3D%2734%27%20y%3D%27176%27%20width%3D%2738%27%20height%3D%273%27%20transform%3D%27rotate(-24%2040%20150)%27%2F%3E%3C%2Fsvg%3E"); }
   html[data-skin="ritsuko"] { --fundo:#050505; --fundo2:#09090A; --cartao:#0E0E0F; --cartao2:#171718; --texto:#F4F1EA; --fraco:#A8A39A; --gap:#E8C86A; --gap-escuro:#2E2610; --violeta:#9FB4FF; --ouro:#F7F4EC; --neon:#E65050; --menta:#5BE08C; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23E8C86A%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23E8C86A%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%273%27%3E%3Cpath%20d%3D%27M20%20180V120h40l20-20h50V40%27%2F%3E%3Cpath%20d%3D%27M60%20190v-40h60l20-20h40%27%2F%3E%3Cpath%20d%3D%27M100%20190v-20h50V90%27%2F%3E%3Cpath%20d%3D%27M180%2030v40h-30%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%27120%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%2740%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27180%27%20cy%3D%27130%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2790%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2770%27%20r%3D%277%27%2F%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27150%27%20r%3D%277%27%2F%3E%3C%2Fsvg%3E"); }
   html[data-skin="asuka"] { --fundo:#080303; --fundo2:#0E0505; --cartao:#140707; --cartao2:#1F0B0B; --texto:#FFEDE8; --fraco:#B9958D; --gap:#F0272F; --gap-escuro:#3A0709; --violeta:#FF9A3C; --ouro:#FF8A1F; --neon:#FF5A2A; --menta:#5BE08C; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23F0272F%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M120%2020l60%2034v70l-60%2034-60-34V54z%27%20fill%3D%27none%27%20stroke%3D%27%23F0272F%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%278%27%2F%3E%3Cpath%20d%3D%27M20%20180l40-70%2012%2040z%27%2F%3E%3Cpath%20d%3D%27M150%20190l30-40%2010%2030z%27%2F%3E%3Cpath%20d%3D%27M40%2060l24-26%204%2030z%27%2F%3E%3C%2Fsvg%3E"); }
@@ -128,7 +129,7 @@
 <script>
 const CONTA = 'https://conta.stereohub.workers.dev';
 const LINKS = { gap: 'https://gap.stereohub.workers.dev', live: 'https://live.stereohub.workers.dev' };
-const SKINS = [["padrao","Eva · NERV","#040404","#FF7A00","#F3EADC"],["misato","Eva · Misato","#07050B","#E3243B","#EFE8F6"],["ritsuko","Eva · Ritsuko","#050505","#E8C86A","#F4F1EA"],["asuka","Eva · Asuka","#080303","#F0272F","#FFEDE8"],["shinji","Eva · Shinji","#050309","#8CFF3F","#EEEAF8"],["rei","Eva · Rei","#04060A","#6FB7FF","#EAF2FF"],["chihiro","Ghibli · Chihiro","#EFE6D6","#B8372E","#2B2622"],["castelo","Ghibli · Castelo","#E9ECF0","#C9621E","#26303B"],["porco","Ghibli · Porco Rosso","#E6EEF2","#C0302A","#1E2A33"],["nausicaa","Ghibli · Nausicaä","#ECEADF","#2F6DB8","#22303A"],["totoro","Ghibli · Totoro","#E8ECDD","#4E8A2A","#25301F"],["kitty","Hello Kitty","#12060B","#FF5FA2","#FFF0F6"],["kuromi","Kuromi","#0A070F","#B57BFF","#F6F0FB"],["tropa","Tropa de Elite","#050505","#D4B23A","#ECEDE6"],["onepiece","One Piece","#061423","#F2C230","#F6EEDC"],["minecraft","Minecraft","#14110E","#5FA83A","#F2F2EE"],["stardew","Stardew","#F3E3B8","#4F8F2A","#3B2414"]];
+const SKINS = [["normal","Normal","#070A14","#2DE2C8","#EAF0FF"],["padrao","Eva · NERV","#040404","#FF7A00","#F3EADC"],["misato","Eva · Misato","#07050B","#E3243B","#EFE8F6"],["ritsuko","Eva · Ritsuko","#050505","#E8C86A","#F4F1EA"],["asuka","Eva · Asuka","#080303","#F0272F","#FFEDE8"],["shinji","Eva · Shinji","#050309","#8CFF3F","#EEEAF8"],["rei","Eva · Rei","#04060A","#6FB7FF","#EAF2FF"],["chihiro","Ghibli · Chihiro","#EFE6D6","#B8372E","#2B2622"],["castelo","Ghibli · Castelo","#E9ECF0","#C9621E","#26303B"],["porco","Ghibli · Porco Rosso","#E6EEF2","#C0302A","#1E2A33"],["nausicaa","Ghibli · Nausicaä","#ECEADF","#2F6DB8","#22303A"],["totoro","Ghibli · Totoro","#E8ECDD","#4E8A2A","#25301F"],["kitty","Hello Kitty","#12060B","#FF5FA2","#FFF0F6"],["kuromi","Kuromi","#0A070F","#B57BFF","#F6F0FB"],["tropa","Tropa de Elite","#050505","#D4B23A","#ECEDE6"],["onepiece","One Piece","#061423","#F2C230","#F6EEDC"],["minecraft","Minecraft","#14110E","#5FA83A","#F2F2EE"],["stardew","Stardew","#F3E3B8","#4F8F2A","#3B2414"]];
 const $ = (id) => document.getElementById(id);
 const ICONES = {
   tela: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m10 8 4 2.5-4 2.5z" fill="currentColor"/></svg>',
@@ -242,7 +243,7 @@ for (const [k, nome, fundo, cor, texto] of SKINS) {
   $('skins').append(b);
 }
 $('btSkin').onclick = () => $('dSkin').showModal();
-aplicarSkin(localStorage.getItem('shSkin') || 'padrao');
+aplicarSkin(localStorage.getItem('shSkin') || 'normal');
 document.addEventListener('visibilitychange', () => { if (!document.hidden && token) carregar(); });
 // No Safari do iPhone (fora do app instalado), mostra como instalar.
 $('dicaInstalar').hidden = !(/iPhone|iPad|iPod/.test(navigator.userAgent) && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches);
