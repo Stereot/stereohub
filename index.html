@@ -1,53 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-skin="asuka" data-fam="eva">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StereoHub</title>
 <link rel="icon" href="stereo-64.png">
 <style>
-  :root { color-scheme: dark; --fundo:#040404; --cartao:#0A0908; --cartao2:#12100D; --borda:#FF7A0030; --borda2:#FF7A0075; --texto:#F3EADC; --fraco:#A39683; --laranja:#FF7A00; --ouro:#FFC21A; --vermelho:#F2251E; --verde:#3DFF8A;
+  :root { color-scheme: dark; --fundo:#040404; --cartao:#0A0908; --cartao2:#12100D; --texto:#F3EADC; --fraco:#A39683; --gap:#FF7A00; --gap-escuro:#2B1500; --ouro:#FFC21A; --neon:#F2251E; --menta:#3DFF8A; --violeta:#A27BFF;
     --titulo:"Bodoni MT","Didot","Playfair Display","Times New Roman",Times,serif; --cond:"Bahnschrift","Barlow Condensed","Arial Narrow",system-ui,sans-serif; --dado:"Cascadia Mono",Consolas,ui-monospace,monospace;
-    --perigo:repeating-linear-gradient(-55deg, var(--ouro) 0 9px, #111 9px 18px); }
+    --arte:none; --tinta:var(--fundo); --raio:0px; --corte:16px; }
+html[data-skin="asuka"] { --fundo:#080303; --fundo2:#0E0505; --cartao:#140707; --cartao2:#1F0B0B; --texto:#FFEDE8; --fraco:#B9958D; --gap:#F0272F; --gap-escuro:#3A0709; --violeta:#FF9A3C; --ouro:#FF8A1F; --neon:#FF5A2A; --menta:#5BE08C; --arte:url("data:image/svg+xml,%3Csvg%20fill%3D%27%23F0272F%27%20fill-opacity%3D%27.13%27%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cpath%20d%3D%27M120%2020l60%2034v70l-60%2034-60-34V54z%27%20fill%3D%27none%27%20stroke%3D%27%23F0272F%27%20stroke-opacity%3D%27.13%27%20stroke-width%3D%278%27%2F%3E%3Cpath%20d%3D%27M20%20180l40-70%2012%2040z%27%2F%3E%3Cpath%20d%3D%27M150%20190l30-40%2010%2030z%27%2F%3E%3Cpath%20d%3D%27M40%2060l24-26%204%2030z%27%2F%3E%3C%2Fsvg%3E"); }
+
+  html { --borda:color-mix(in srgb, var(--gap) 19%, transparent); --borda2:color-mix(in srgb, var(--gap) 46%, transparent); --perigo:repeating-linear-gradient(-55deg, var(--ouro) 0 9px, #111 9px 18px);
+    --fundoPadrao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0 56 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%23888' stroke-opacity='.08'/%3E%3C/svg%3E"); }
   * { box-sizing:border-box; }
   body { margin:0; min-height:100vh; color:var(--texto); font:16px/1.55 var(--cond); background:
-      radial-gradient(ellipse 80% 50% at 85% 0%, #FF7A0022, transparent 70%),
-      radial-gradient(ellipse 60% 40% at 0% 100%, #F2251E14, transparent 70%),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0 56 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%23FF7A00' stroke-opacity='.07'/%3E%3C/svg%3E"),
-      var(--fundo); }
+      var(--arte) right -30px bottom -30px / min(46vw, 440px) no-repeat fixed,
+      radial-gradient(ellipse 80% 50% at 85% 0%, color-mix(in srgb, var(--gap) 14%, transparent), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 0% 100%, color-mix(in srgb, var(--neon) 8%, transparent), transparent 70%),
+      var(--fundoPadrao), var(--fundo); }
   body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg, #0000 0 2px, #0000002e 2px 3px); }
   .fita { height:10px; background:var(--perigo); }
   .topo { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 24px; border-bottom:1px solid var(--borda); font:12px var(--dado); letter-spacing:.18em; color:var(--fraco); text-transform:uppercase; }
-  .topo b { color:var(--laranja); font-weight:400; } .topo i { font-style:normal; color:var(--verde); }
-  .topo i::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--verde); box-shadow:0 0 8px var(--verde); margin-right:7px; animation:pisca 1.6s infinite; }
+  .topo b { color:var(--gap); font-weight:400; } .topo i { font-style:normal; color:var(--menta); }
+  .topo i::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--menta); box-shadow:0 0 8px var(--menta); margin-right:7px; animation:pisca 1.6s infinite; }
   @keyframes pisca { 50% { opacity:.25; } }
   main { max-width:780px; margin:0 auto; padding:56px 24px 64px; position:relative; }
-  .aviso { font:12px var(--dado); letter-spacing:.22em; color:var(--vermelho); text-transform:uppercase; margin:0 0 14px; }
+  .aviso { font:12px var(--dado); letter-spacing:.22em; color:var(--neon); text-transform:uppercase; margin:0 0 14px; }
   .marca { display:flex; align-items:center; gap:18px; }
-  .marca img { width:64px; height:64px; filter:drop-shadow(0 0 14px #FF7A0066); }
-  h1 { font:700 clamp(44px, 9vw, 76px)/.95 var(--titulo); margin:0; letter-spacing:-.01em; text-shadow:0 0 30px #FF7A0040; }
-  h1 span { color:var(--laranja); }
-  .sub { font:600 13px var(--cond); letter-spacing:.34em; text-transform:uppercase; color:var(--laranja); margin:10px 0 0; }
+  .marca img { width:64px; height:64px; border-radius:var(--raio); filter:drop-shadow(0 0 14px color-mix(in srgb, var(--gap) 40%, transparent)); }
+  h1 { font:700 clamp(44px, 9vw, 76px)/.95 var(--titulo); margin:0; letter-spacing:-.01em; text-shadow:0 0 30px color-mix(in srgb, var(--gap) 25%, transparent); }
+  h1 span { color:var(--gap); }
+  .sub { font:600 13px var(--cond); letter-spacing:.34em; text-transform:uppercase; color:var(--gap); margin:10px 0 0; }
   p { color:var(--fraco); font-size:17px; }
   .lead { color:var(--texto); font-size:19px; margin:26px 0 0; max-width:600px; }
-  .baixar { display:inline-flex; align-items:center; gap:12px; margin:30px 0 10px; padding:16px 30px; background:var(--laranja); color:var(--fundo); text-decoration:none; font:700 19px var(--cond); letter-spacing:.12em; text-transform:uppercase;
-    clip-path:polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px)); box-shadow:0 0 24px #FF7A0066; transition:filter .15s, transform .1s; }
-  .baixar:hover { filter:brightness(1.15); } .baixar:active { transform:translateY(1px); }
+  .baixar { display:inline-flex; align-items:center; gap:12px; margin:30px 0 10px; padding:16px 30px; background:var(--gap); color:var(--tinta); text-decoration:none; font:700 19px var(--cond); letter-spacing:.12em; text-transform:uppercase; border-radius:var(--raio);
+    clip-path:polygon(0 0, calc(100% - var(--corte)) 0, 100% var(--corte), 100% 100%, var(--corte) 100%, 0 calc(100% - var(--corte))); box-shadow:0 0 24px color-mix(in srgb, var(--gap) 40%, transparent); transition:filter .15s, transform .1s; }
+  .baixar:hover { filter:brightness(1.12); } .baixar:active { transform:translateY(1px); }
   .baixar svg { width:22px; height:22px; }
   .nota { font:13px var(--dado); color:var(--fraco); letter-spacing:.04em; }
   h2 { font:600 13px var(--cond); letter-spacing:.3em; text-transform:uppercase; color:var(--fraco); display:flex; align-items:center; gap:12px; margin:48px 0 16px; }
   h2::after { content:""; flex:1; height:1px; background:var(--borda2); }
   ol { list-style:none; padding:0; margin:0; counter-reset:passo; display:grid; gap:10px; }
-  ol li { counter-increment:passo; display:grid; grid-template-columns:48px 1fr; gap:14px; align-items:start; background:var(--cartao); border:1px solid var(--borda); border-left:3px solid var(--laranja); padding:14px 16px; color:var(--texto); }
-  ol li::before { content:"0" counter(passo); font:700 26px/1 var(--dado); color:var(--laranja); }
+  ol li { counter-increment:passo; display:grid; grid-template-columns:48px 1fr; gap:14px; align-items:start; background:var(--cartao); border:1px solid var(--borda); border-left:3px solid var(--gap); padding:14px 16px; color:var(--texto); border-radius:var(--raio); }
+  ol li::before { content:"0" counter(passo); font:700 26px/1 var(--dado); color:var(--gap); }
   ol li .nota { display:block; margin-top:6px; }
   .cartoes { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:12px; }
-  .cartao { position:relative; background:linear-gradient(160deg, var(--cartao2), var(--cartao)); border:1px solid var(--borda2); padding:18px 16px 16px; clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
-  .cartao::before { content:attr(data-n); position:absolute; top:10px; right:18px; font:11px var(--dado); color:var(--laranja); letter-spacing:.14em; }
+  .cartao { position:relative; background:linear-gradient(160deg, var(--cartao2), var(--cartao)); border:1px solid var(--borda2); padding:18px 16px 16px; border-radius:var(--raio); clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
+  .cartao::before { content:attr(data-n); position:absolute; top:10px; right:18px; font:11px var(--dado); color:var(--gap); letter-spacing:.14em; }
   .cartao b { display:block; font:700 22px var(--titulo); margin-bottom:4px; }
   .cartao span { color:var(--fraco); font-size:14px; }
-  .cartao i { display:block; height:3px; width:36px; background:var(--laranja); margin-bottom:12px; }
-  footer { border-top:1px solid var(--borda); padding:18px 24px; text-align:center; font:11px var(--dado); letter-spacing:.2em; color:#6B6153; text-transform:uppercase; }
+  .cartao i { display:block; height:3px; width:36px; background:var(--gap); margin-bottom:12px; }
+  footer { border-top:1px solid var(--borda); padding:18px 24px; text-align:center; font:11px var(--dado); letter-spacing:.2em; color:var(--fraco); opacity:.7; text-transform:uppercase; }
+
   @media (max-width:560px) { .topo span:last-child { display:none; } main { padding-top:36px; } }
 </style>
 </head>
@@ -61,7 +66,6 @@
   <p class="lead">O app da Stereo: entre com sua conta e tenha a live (assistir e transmitir com o OBS), o GAP, a SkyCity e o servidor do Skyrim num lugar só.</p>
   <a class="baixar" id="baixar" href="https://github.com/Stereot/stereohub/releases/latest/download/StereoHub.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Baixar para Windows</a>
   <div class="nota" id="versao">Windows 10 ou 11 · não precisa de admin</div>
-
   <h2>Como instalar</h2>
   <ol>
     <li><div>Abra o <b>StereoHub.exe</b> baixado e clique em <b>Sim</b> para instalar.
@@ -69,7 +73,6 @@
     <li><div>Crie sua conta.</div></li>
     <li><div>Espere a liberação. Os cartões aparecem sozinhos.</div></li>
   </ol>
-
   <h2>O que tem dentro</h2>
   <div class="cartoes">
     <div class="cartao" data-n="01"><i></i><b>Live</b><span>assistir e transmitir</span></div>
