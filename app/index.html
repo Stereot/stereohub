@@ -77,6 +77,7 @@
   .skins button[aria-pressed="true"] { border-color: var(--texto); }
   .skins i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
   .dica { margin-top: 18px; font-size: 13px; color: var(--fraco); text-align: center; }
+  .link { background: none; border: 0; padding: 4px; color: var(--gap); font-weight: 700; text-decoration: underline; cursor: pointer; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -97,7 +98,25 @@
       <div class="erro" id="eErro"></div>
       <button class="bt" id="eBt">Entrar</button>
     </form>
-    <div class="dica">Ainda não tem conta? Crie no StereoHub do PC e peça para o typed liberar.</div>
+    <div class="dica">Ainda não tem conta? <button type="button" class="link" id="irCriar">Criar conta</button></div>
+  </section>
+
+  <section id="telaCriar" hidden>
+    <form id="fCriar">
+      <h2>Criar conta</h2>
+      <p>Depois de criar, o typed recebe um aviso e libera os apps para você. A mesma conta vale no StereoHub do PC.</p>
+      <label>Seu nome (aparece para os amigos)<input id="cNome" maxlength="40" autocomplete="nickname" required></label>
+      <label>Usuário (para entrar)<input id="cUsuario" maxlength="24" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></label>
+      <p>3 a 24 caracteres: letras minúsculas, números, ponto, traço ou _.</p>
+      <label>E-mail<input id="cEmail" type="email" maxlength="200" autocomplete="email" autocapitalize="none" required></label>
+      <p>É por ele que você fica sabendo da liberação e recupera a senha.</p>
+      <label>Senha<input id="cSenha" type="password" autocomplete="new-password" required></label>
+      <label>Repita a senha<input id="cSenha2" type="password" autocomplete="new-password" required></label>
+      <p>Pelo menos 8 caracteres, com letra maiúscula, minúscula, número e símbolo.</p>
+      <div class="erro" id="cErro"></div>
+      <button class="bt" id="cBt">Criar conta</button>
+    </form>
+    <div class="dica">Já tem conta? <button type="button" class="link" id="irEntrar">Entrar</button></div>
   </section>
 
   <section id="telaSenha" hidden>
@@ -143,6 +162,9 @@ const CARTOES = [
   { serv: 'gap', ir: '#/historico', nome: 'Histórico', txt: 'Suas partidas: PDL, nota e APM', ico: 'hist', cor: 'var(--violeta)' },
   { serv: 'gap', ir: '#/comunidade', nome: 'Plays da comunidade', txt: 'Os melhores lances da galera', ico: 'com', cor: 'var(--ouro)' },
 ];
+const ERROS_CRIAR = { usuario_invalido: 'Usuário inválido: use 3 a 24 caracteres, só letras minúsculas, números, ponto, traço ou _.', usuario_existe: 'Esse usuário já existe. Escolha outro.',
+  email_obrigatorio: 'Informe um e-mail.', email_invalido: 'Esse e-mail não parece válido.', email_existe: 'Já existe uma conta com esse e-mail.', nome_invalido: 'Informe seu nome.',
+  muitos_cadastros: 'Muitas contas criadas desta internet agora. Tente de novo daqui a 1 hora.', muitas_tentativas: 'Muitas tentativas. Espere alguns minutos e tente de novo.' };
 const ERROS = { login_errado: 'Usuário ou senha errados.', muitas_tentativas: 'Muitas tentativas. Espere alguns minutos e tente de novo.', bloqueado: 'Esta conta está bloqueada.',
   senha_atual_errada: 'A senha atual (provisória) está errada.', sem_acesso: 'Sua conta não tem esse serviço liberado.' };
 
@@ -154,11 +176,11 @@ async function api(m, rota, corpo) {
   let j = {}; try { j = await r.json(); } catch {}
   return { s: r.status, j };
 }
-function tela(id) { for (const t of ['telaEntrar', 'telaSenha', 'telaInicio']) $(t).hidden = t !== id; }
+function tela(id) { for (const t of ['telaEntrar', 'telaCriar', 'telaSenha', 'telaInicio']) $(t).hidden = t !== id; }
 
 function mostrarInicio() {
   $('quem').textContent = 'Oi, ' + (conta.nome || conta.usuario);
-  const meus = conta.servicos || [];
+  const meus = conta.status === 'liberado' ? conta.servicos || [] : [];
   const av = $('avisoConta');
   av.hidden = conta.status === 'liberado';
   if (conta.status === 'pendente') av.textContent = 'Sua conta está esperando o typed liberar. Assim que ele liberar, os apps aparecem aqui.';
@@ -224,6 +246,21 @@ $('fSenha').onsubmit = async (ev) => {
     await carregar();
   } catch { $('sErro').textContent = 'Sem conexão com o StereoHub.'; }
   finally { $('sBt').disabled = false; }
+};
+$('irCriar').onclick = () => { $('cErro').textContent = ''; tela('telaCriar'); };
+$('irEntrar').onclick = () => tela('telaEntrar');
+$('fCriar').onsubmit = async (ev) => {
+  ev.preventDefault(); $('cErro').textContent = '';
+  if ($('cSenha').value !== $('cSenha2').value) { $('cErro').textContent = 'As duas senhas não estão iguais.'; return; }
+  $('cBt').disabled = true;
+  try {
+    const r = await api('POST', '/api/cadastro', { nome: $('cNome').value.trim(), usuario: $('cUsuario').value.trim().toLowerCase(), email: $('cEmail').value.trim(), senha: $('cSenha').value });
+    if (!r.j.ok) { $('cErro').textContent = ERROS_CRIAR[r.j.erro] || (String(r.j.erro || '').startsWith('senha') ? 'Essa senha não serve: use pelo menos 8 caracteres, com maiúscula, minúscula, número e símbolo, sem ser óbvia nem parecida com o usuário.' : 'Não deu para criar a conta agora.'); return; }
+    token = r.j.token; localStorage.setItem('shToken', token);
+    for (const i of ['cSenha', 'cSenha2']) $(i).value = '';
+    await carregar();
+  } catch { $('cErro').textContent = 'Sem conexão com o StereoHub.'; }
+  finally { $('cBt').disabled = false; }
 };
 $('btSair').onclick = () => { if (confirm('Sair da sua conta neste celular?')) sair(); };
 $('btAtualizar').onclick = carregar;
