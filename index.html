@@ -6,42 +6,80 @@
 <title>StereoHub</title>
 <link rel="icon" href="stereo-64.png">
 <style>
-  :root { color-scheme: dark; }
-  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: radial-gradient(ellipse at top, #232850, #15191F 70%) fixed; color: #EDEDF2; }
-  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
-  .marca { display: flex; align-items: center; gap: 16px; }
-  .marca img { width: 64px; height: 64px; }
-  h1 { font-size: 40px; margin: 0; }
-  p { color: #9AA0B4; line-height: 1.6; font-size: 17px; }
-  .baixar { display: inline-block; margin: 24px 0 8px; padding: 14px 28px; border-radius: 10px; background: #FF2D2D; color: #fff; box-shadow: 0 0 18px rgba(255,45,45,.55); text-decoration: none; font-size: 18px; font-weight: 600; }
-  .baixar:hover { background: #FF4A4A; box-shadow: 0 0 26px rgba(255,45,45,.75); }
-  .nota { font-size: 14px; color: #6C7080; }
-  .cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 40px; }
-  .cartao { background: rgba(21,25,31,.75); border: 1px solid #2E3350; border-radius: 14px; padding: 16px; }
-  .cartao b { display: block; font-size: 16px; margin-bottom: 4px; }
-  .cartao span { color: #8C90A0; font-size: 14px; }
-  ol { color: #9AA0B4; line-height: 1.8; }
+  :root { color-scheme: dark; --fundo:#040404; --cartao:#0A0908; --cartao2:#12100D; --borda:#FF7A0030; --borda2:#FF7A0075; --texto:#F3EADC; --fraco:#A39683; --laranja:#FF7A00; --ouro:#FFC21A; --vermelho:#F2251E; --verde:#3DFF8A;
+    --titulo:"Bodoni MT","Didot","Playfair Display","Times New Roman",Times,serif; --cond:"Bahnschrift","Barlow Condensed","Arial Narrow",system-ui,sans-serif; --dado:"Cascadia Mono",Consolas,ui-monospace,monospace;
+    --perigo:repeating-linear-gradient(-55deg, var(--ouro) 0 9px, #111 9px 18px); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; color:var(--texto); font:16px/1.55 var(--cond); background:
+      radial-gradient(ellipse 80% 50% at 85% 0%, #FF7A0022, transparent 70%),
+      radial-gradient(ellipse 60% 40% at 0% 100%, #F2251E14, transparent 70%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0 56 16v32L28 64 0 48V16zM28 64v33' fill='none' stroke='%23FF7A00' stroke-opacity='.07'/%3E%3C/svg%3E"),
+      var(--fundo); }
+  body::after { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg, #0000 0 2px, #0000002e 2px 3px); }
+  .fita { height:10px; background:var(--perigo); }
+  .topo { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 24px; border-bottom:1px solid var(--borda); font:12px var(--dado); letter-spacing:.18em; color:var(--fraco); text-transform:uppercase; }
+  .topo b { color:var(--laranja); font-weight:400; } .topo i { font-style:normal; color:var(--verde); }
+  .topo i::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--verde); box-shadow:0 0 8px var(--verde); margin-right:7px; animation:pisca 1.6s infinite; }
+  @keyframes pisca { 50% { opacity:.25; } }
+  main { max-width:780px; margin:0 auto; padding:56px 24px 64px; position:relative; }
+  .aviso { font:12px var(--dado); letter-spacing:.22em; color:var(--vermelho); text-transform:uppercase; margin:0 0 14px; }
+  .marca { display:flex; align-items:center; gap:18px; }
+  .marca img { width:64px; height:64px; filter:drop-shadow(0 0 14px #FF7A0066); }
+  h1 { font:700 clamp(44px, 9vw, 76px)/.95 var(--titulo); margin:0; letter-spacing:-.01em; text-shadow:0 0 30px #FF7A0040; }
+  h1 span { color:var(--laranja); }
+  .sub { font:600 13px var(--cond); letter-spacing:.34em; text-transform:uppercase; color:var(--laranja); margin:10px 0 0; }
+  p { color:var(--fraco); font-size:17px; }
+  .lead { color:var(--texto); font-size:19px; margin:26px 0 0; max-width:600px; }
+  .baixar { display:inline-flex; align-items:center; gap:12px; margin:30px 0 10px; padding:16px 30px; background:var(--laranja); color:var(--fundo); text-decoration:none; font:700 19px var(--cond); letter-spacing:.12em; text-transform:uppercase;
+    clip-path:polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px)); box-shadow:0 0 24px #FF7A0066; transition:filter .15s, transform .1s; }
+  .baixar:hover { filter:brightness(1.15); } .baixar:active { transform:translateY(1px); }
+  .baixar svg { width:22px; height:22px; }
+  .nota { font:13px var(--dado); color:var(--fraco); letter-spacing:.04em; }
+  h2 { font:600 13px var(--cond); letter-spacing:.3em; text-transform:uppercase; color:var(--fraco); display:flex; align-items:center; gap:12px; margin:48px 0 16px; }
+  h2::after { content:""; flex:1; height:1px; background:var(--borda2); }
+  ol { list-style:none; padding:0; margin:0; counter-reset:passo; display:grid; gap:10px; }
+  ol li { counter-increment:passo; display:grid; grid-template-columns:48px 1fr; gap:14px; align-items:start; background:var(--cartao); border:1px solid var(--borda); border-left:3px solid var(--laranja); padding:14px 16px; color:var(--texto); }
+  ol li::before { content:"0" counter(passo); font:700 26px/1 var(--dado); color:var(--laranja); }
+  ol li .nota { display:block; margin-top:6px; }
+  .cartoes { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:12px; }
+  .cartao { position:relative; background:linear-gradient(160deg, var(--cartao2), var(--cartao)); border:1px solid var(--borda2); padding:18px 16px 16px; clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
+  .cartao::before { content:attr(data-n); position:absolute; top:10px; right:18px; font:11px var(--dado); color:var(--laranja); letter-spacing:.14em; }
+  .cartao b { display:block; font:700 22px var(--titulo); margin-bottom:4px; }
+  .cartao span { color:var(--fraco); font-size:14px; }
+  .cartao i { display:block; height:3px; width:36px; background:var(--laranja); margin-bottom:12px; }
+  footer { border-top:1px solid var(--borda); padding:18px 24px; text-align:center; font:11px var(--dado); letter-spacing:.2em; color:#6B6153; text-transform:uppercase; }
+  @media (max-width:560px) { .topo span:last-child { display:none; } main { padding-top:36px; } }
 </style>
 </head>
 <body>
+<div class="fita"></div>
+<div class="topo"><span><b>STEREO</b> / HUB · SISTEMA</span><span><i></i>Online</span></div>
 <main>
-  <div class="marca"><img src="stereo-64.png" alt=""><h1>StereoHub</h1></div>
-  <p>O app da Stereo: entre com sua conta e tenha a live (assistir e transmitir com o OBS), o GAP, a SkyCity, e o servidor do Skyrim num lugar só.</p>
-  <a class="baixar" id="baixar" href="https://github.com/Stereot/stereohub/releases/latest/download/StereoHub.exe">Baixar para Windows</a>
+  <p class="aviso">Acesso para amigos · conta própria</p>
+  <div class="marca"><img src="stereo-64.png" alt=""><h1>Stereo<span>Hub</span></h1></div>
+  <p class="sub">Live · GAP · SkyCity · Skyrim</p>
+  <p class="lead">O app da Stereo: entre com sua conta e tenha a live (assistir e transmitir com o OBS), o GAP, a SkyCity e o servidor do Skyrim num lugar só.</p>
+  <a class="baixar" id="baixar" href="https://github.com/Stereot/stereohub/releases/latest/download/StereoHub.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Baixar para Windows</a>
   <div class="nota" id="versao">Windows 10 ou 11 · não precisa de admin</div>
+
+  <h2>Como instalar</h2>
   <ol>
-    <li>Abra o <b>StereoHub.exe</b> baixado e clique em <b>Sim</b> para instalar.<br>
-      <span class="nota">Se aparecer "O Windows protegeu o computador", clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. O aviso aparece porque o app ainda não tem assinatura digital.</span></li>
-    <li>Crie sua conta.</li>
-    <li>Espere a liberação. Os cartões aparecem sozinhos.</li>
+    <li><div>Abra o <b>StereoHub.exe</b> baixado e clique em <b>Sim</b> para instalar.
+      <span class="nota">Se aparecer "O Windows protegeu o computador", clique em Mais informações e depois em Executar assim mesmo. O aviso aparece porque o app ainda não tem assinatura digital.</span></div></li>
+    <li><div>Crie sua conta.</div></li>
+    <li><div>Espere a liberação. Os cartões aparecem sozinhos.</div></li>
   </ol>
+
+  <h2>O que tem dentro</h2>
   <div class="cartoes">
-    <div class="cartao"><b>📺 Live</b><span>assistir e transmitir</span></div>
-    <div class="cartao"><b>🎮 GAP</b><span>gravar e enviar partidas</span></div>
-    <div class="cartao"><b>🏰 SkyCity</b><span>a cidade do Mundus</span></div>
-    <div class="cartao"><b>🐉 Skyrim</b><span>servidor do Together</span></div>
+    <div class="cartao" data-n="01"><i></i><b>Live</b><span>assistir e transmitir</span></div>
+    <div class="cartao" data-n="02"><i></i><b>GAP</b><span>gravar partidas, review e montagens</span></div>
+    <div class="cartao" data-n="03"><i></i><b>SkyCity</b><span>a cidade do Mundus</span></div>
+    <div class="cartao" data-n="04"><i></i><b>Skyrim</b><span>servidor do Together</span></div>
   </div>
 </main>
+<footer>Stereo · feito entre amigos</footer>
+<div class="fita"></div>
 <script>
   fetch("https://api.github.com/repos/Stereot/stereohub/releases/latest")
     .then(r => r.ok ? r.json() : null)
