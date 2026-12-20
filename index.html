@@ -51,6 +51,12 @@ html[data-skin="asuka"] { --fundo:#080303; --fundo2:#0E0505; --cartao:#140707; -
   .cartao b { display:block; font:700 22px var(--titulo); margin-bottom:4px; }
   .cartao span { color:var(--fraco); font-size:14px; }
   .cartao i { display:block; height:3px; width:36px; background:var(--gap); margin-bottom:12px; }
+  .linux { background:var(--cartao); border:1px solid var(--borda); border-left:3px solid var(--violeta); padding:18px 20px; border-radius:var(--raio); }
+  .linux p { margin:0 0 12px; font-size:16px; } .linux p:last-child { margin-bottom:0; } .linux b { color:var(--texto); }
+  .baixar2 { display:inline-flex; align-items:center; gap:10px; padding:11px 20px; border:1px solid var(--borda2); color:var(--texto); text-decoration:none; font:700 15px var(--cond); letter-spacing:.1em; text-transform:uppercase; border-radius:var(--raio); margin:2px 0 12px; }
+  .baixar2:hover { border-color:var(--gap); color:var(--gap); } .baixar2 svg { width:18px; height:18px; }
+  .linux code { font:13px var(--dado); color:var(--menta); background:var(--fundo); border:1px solid var(--borda); padding:1px 6px; }
+  .linux pre { font:13px/1.6 var(--dado); color:var(--menta); background:var(--fundo); border:1px solid var(--borda); padding:10px 12px; margin:0 0 12px; overflow-x:auto; }
   footer { border-top:1px solid var(--borda); padding:18px 24px; text-align:center; font:11px var(--dado); letter-spacing:.2em; color:var(--fraco); opacity:.7; text-transform:uppercase; }
 
   @media (max-width:560px) { .topo span:last-child { display:none; } main { padding-top:36px; } }
@@ -79,6 +85,18 @@ html[data-skin="asuka"] { --fundo:#080303; --fundo2:#0E0505; --cartao:#140707; -
     <div class="cartao" data-n="02"><i></i><b>GAP</b><span>gravar partidas, review e montagens</span></div>
     <div class="cartao" data-n="03"><i></i><b>SkyCity</b><span>a cidade do Mundus</span></div>
     <div class="cartao" data-n="04"><i></i><b>Skyrim</b><span>servidor do Together</span></div>
+  </div>
+  <h2 id="linux">Usa Linux?</h2>
+  <div class="linux">
+    <p>O app é só para Windows, mas no Linux dá para usar a <b>Live</b>:</p>
+    <p><b>Assistir:</b> abra a sala no navegador, em <a href="https://live.stereohub.workers.dev" style="color:var(--gap)">live.stereohub.workers.dev</a>, e entre com sua conta.</p>
+    <p><b>Transmitir com o OBS:</b> baixe o programinha de terminal, que entra com a sua conta, escolhe a sala e liga o OBS sozinho.</p>
+    <a class="baixar2" href="linux/stereohub-transmitir-linux-1.0.0.tar.gz" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Baixar para Linux · 1.0.0</a>
+    <p>Precisa do OBS 28 ou mais novo, do Node.js 18+ e do ffmpeg. Não precisa de sudo para transmitir. No terminal, na pasta onde baixou:</p>
+    <pre>tar -xzf stereohub-transmitir-linux-1.0.0.tar.gz
+cd stereohub-transmitir
+./stereohub-transmitir</pre>
+    <p class="nota">Deu "Permissão negada"? Rode <code>chmod +x stereohub-transmitir</code> ou <code>sh stereohub-transmitir</code>. O passo a passo completo (OBS, som do jogo, Wayland) está no <a href="linux/LEIA-ME.txt" style="color:var(--gap)">LEIA-ME</a>. O GAP não funciona no Linux, porque o próprio LoL não roda lá.</p>
   </div>
 </main>
 <footer>Stereo · feito entre amigos</footer>
