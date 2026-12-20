@@ -1,0 +1,49 @@
+StereoHub · Transmitir no Stereo Live pelo OBS (Linux)
+=====================================================
+
+O app StereoHub é só para Windows. No Linux, este programinha de terminal faz o mesmo que o botão
+"Transmitir" do cartão do Live: entra com a sua conta, escolhe a sala e manda o OBS para lá.
+Para só ASSISTIR não precisa dele: abra a sala do Stereo Live no navegador.
+
+PRECISA TER
+  - OBS Studio 28 ou mais novo (o da loja de apps / Flatpak serve)
+  - Node.js 18 ou mais novo e ffmpeg
+      Ubuntu/Mint/Debian:  sudo apt install nodejs ffmpeg
+      Fedora:              sudo dnf install nodejs ffmpeg
+      Arch:                sudo pacman -S nodejs ffmpeg
+  - Conta StereoHub liberada para o Live
+
+PRIMEIRA VEZ
+  1. Extraia a pasta onde quiser.
+  2. No OBS: Ferramentas > Configurações do servidor WebSocket > marque "Ativar servidor WebSocket" > OK.
+     (Assim o programa liga e desliga a transmissão do OBS sozinho. Sem isso também funciona, mas você
+     configura o destino à mão: o programa mostra o que colocar.)
+  3. No OBS, monte a cena: "Captura de tela (PipeWire)" ou "Captura de janela" para o jogo, e o som:
+     - som do PC todo: "Captura de saída de áudio" (já vem no OBS);
+     - só o som de um programa: instale o plugin "obs-pipewire-audio-capture" e use
+       "Captura de áudio de aplicativo".
+     Codificador: H.264 (x264 ou o da placa) e áudio AAC, que é o padrão do OBS.
+
+PARA TRANSMITIR
+  Abra o OBS, depois um terminal na pasta e rode:
+      ./stereohub-transmitir
+  Ele pede usuário e senha (só na primeira vez, se mandar lembrar), mostra as salas e começa.
+  Para parar: Ctrl+C no terminal. Ele para o OBS e devolve o destino que o OBS tinha antes (ex.: Twitch).
+
+  Opções:  --sala geral     entra direto nessa sala
+           --porta 1936     se a 1935 estiver ocupada (ele já tenta a próxima sozinho)
+           --sair           esquece a sua conta neste PC
+
+PERMISSÕES DO LINUX
+  - Não precisa de sudo para transmitir (só para instalar o Node/ffmpeg). Não rode com sudo.
+  - "Permissão negada" ao rodar ./stereohub-transmitir: o arquivo perdeu a permissão de executar
+    (acontece se a pasta passou por zip ou pen drive). Resolva com:  chmod +x stereohub-transmitir
+    ou rode assim:  sh stereohub-transmitir
+  - No Wayland (Ubuntu, Fedora, KDE novos), o próprio sistema pergunta qual tela ou janela o OBS pode
+    capturar, às vezes toda vez que o OBS abre. É normal: escolha e confirme. Sem isso a tela fica preta.
+  - Não precisa liberar nada no firewall: o OBS e o programa conversam só dentro do seu PC (127.0.0.1).
+  - OBS pela Flatpak funciona igual; o programa acha a configuração do WebSocket dele sozinho.
+
+PRIVACIDADE
+  A senha da conta vai só para o servidor de contas do StereoHub. Se mandar lembrar, fica guardada só a
+  sessão (não a senha) em ~/.config/stereohub/sessao, que só o seu usuário lê.
