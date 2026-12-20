@@ -23,13 +23,18 @@ O QUE ELE INSTALA PARA VOCÊ (sempre perguntando)
   - ffmpeg (para transmitir): pelo instalador da sua distro. O próprio Linux abre uma janela pedindo a SUA senha;
     o StereoHub nunca vê essa senha.
   - OBS Studio: pela Flathub, só no seu usuário (sem senha). Sem Flatpak, pelo instalador da distro.
+  - Som por programa (plugin "PipeWire Audio Capture", de dimtpap): vem junto com o OBS, sem senha.
+    OBS da Flathub: o complemento oficial da Flathub. OBS da distro: a versão 1.2.2 do GitHub do autor, conferida
+    pela assinatura, na pasta de plugins do seu usuário. Já tinha o OBS? Aparece o botão "Instalar" no app.
 
 TRANSMITIR
   1. No cartão Live, escolha a sala e clique em Transmitir.
   2. O StereoHub aponta o OBS para a sala e começa. Monte a cena no próprio OBS:
      - jogo/janela: "Captura de tela (PipeWire)" ou "Captura de janela";
      - som do PC todo: "Captura de saída de áudio" (já vem no OBS);
-     - só o som de um programa: plugin "obs-pipewire-audio-capture" > "Captura de áudio de aplicativo".
+     - só o som de um programa: "Captura de áudio de aplicativo (PipeWire)" (o plugin que o app instala).
+       Precisa do PipeWire, que já vem nas distros atuais. Sem ele, o app não instala o plugin (o OBS travaria);
+       use "Captura de saída de áudio". Se a lista vier vazia, feche e abra o OBS.
   3. Parar: botão Parar. O OBS volta para o destino que tinha antes (ex.: Twitch), igualzinho.
   Para o StereoHub conseguir mandar no OBS, abra o OBS pelo botão "Abrir OBS" do app na primeira vez
   (ele liga o WebSocket do OBS com uma senha só sua). Se o OBS estiver aberto antes, feche e abra por ali.
