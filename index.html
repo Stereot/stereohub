@@ -88,15 +88,14 @@ html[data-skin="asuka"] { --fundo:#080303; --fundo2:#0E0505; --cartao:#140707; -
   </div>
   <h2 id="linux">Usa Linux?</h2>
   <div class="linux">
-    <p>O app é só para Windows, mas no Linux dá para usar a <b>Live</b>:</p>
-    <p><b>Assistir:</b> abra a sala no navegador, em <a href="https://live.stereohub.workers.dev" style="color:var(--gap)">live.stereohub.workers.dev</a>, e entre com sua conta.</p>
-    <p><b>Transmitir com o OBS:</b> baixe o programinha de terminal, que entra com a sua conta, escolhe a sala e liga o OBS sozinho.</p>
-    <a class="baixar2" href="linux/stereohub-transmitir-linux-1.0.0.tar.gz" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Baixar para Linux · 1.0.0</a>
-    <p>Precisa do OBS 28 ou mais novo, do Node.js 18+ e do ffmpeg. Não precisa de sudo para transmitir. No terminal, na pasta onde baixou:</p>
-    <pre>tar -xzf stereohub-transmitir-linux-1.0.0.tar.gz
-cd stereohub-transmitir
-./stereohub-transmitir</pre>
-    <p class="nota">Deu "Permissão negada"? Rode <code>chmod +x stereohub-transmitir</code> ou <code>sh stereohub-transmitir</code>. O passo a passo completo (OBS, som do jogo, Wayland) está no <a href="linux/LEIA-ME.txt" style="color:var(--gap)">LEIA-ME</a>. O GAP não funciona no Linux, porque o próprio LoL não roda lá.</p>
+    <p>O app tem versão para Linux, com janela própria e a mesma conta do Windows: <b>Live</b> (assistir e transmitir com o OBS), <b>GAP</b> no site, <b>SkyCity</b> e o endereço do <b>Skyrim</b>.</p>
+    <a class="baixar2" href="linux/stereohub-linux-1.1.0.tar.gz" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>Baixar para Linux · 1.1.0</a>
+    <p>Instala sem sudo. No terminal, na pasta onde baixou:</p>
+    <pre>tar -xzf stereohub-linux-1.1.0.tar.gz
+cd stereohub
+./instalar.sh</pre>
+    <p>Depois é só abrir o <b>StereoHub</b> pelo menu de aplicativos. Se faltar o Node.js, ele oferece baixar o oficial; o ffmpeg e o OBS ele instala por um botão dentro do app.</p>
+    <p class="nota">Deu "Permissão negada"? Rode <code>sh instalar.sh</code>. O passo a passo completo (OBS, som do jogo, Wayland) está no <a href="linux/LEIA-ME.txt" style="color:var(--gap)">LEIA-ME</a>. O gravador do GAP e o login no LoL não existem no Linux, porque o próprio LoL não roda lá.</p>
   </div>
 </main>
 <footer>Stereo · feito entre amigos</footer>
