@@ -38,6 +38,8 @@ TRANSMITIR
   3. Parar: botão Parar. O OBS volta para o destino que tinha antes (ex.: Twitch), igualzinho.
   Para o StereoHub conseguir mandar no OBS, abra o OBS pelo botão "Abrir OBS" do app na primeira vez
   (ele liga o WebSocket do OBS com uma senha só sua). Se o OBS estiver aberto antes, feche e abra por ali.
+  Na primeira vez, o OBS pode abrir o "Assistente de configuração automática": responda ou feche essa janela antes
+  de transmitir; enquanto ela estiver aberta, o OBS não começa a transmissão.
 
 PERMISSÕES DO LINUX
   - Não use sudo para instalar nem para abrir: tudo fica no seu usuário (~/.local/share/stereohub).
